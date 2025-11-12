@@ -1,0 +1,501 @@
+Monthly_Sales,Age,Gender,Leads_Converted,Sales_Target_Achieved,Department,Promotion_Status,Region,Years_of_Experience,Education_Level,Customer_Satisfaction_Score,Work_Hours_Category,Training_Completed,Performance_Level
+24819.073622524684,58,Female,0.0,Yes,Online,Promoted,South,19,Bachelor,3.9518124556788976,Low,Yes,High
+14799.433542366558,30,Female,38.0,Yes,Retail,Promoted,West,1,High School,9.865186929589946,Low,Yes,Medium
+19418.969704405954,32,Male,71.0,Yes,Online,Not Promoted,South,6,Bachelor,7.32846946357819,Moderate,Yes,High
+25586.328277165096,40,Female,17.0,Yes,Retail,Not Promoted,East,10,Master,6.257592624096208,Moderate,No,Low
+19557.626117554457,36,Female,83.0,No,Online,Not Promoted,West,8,Bachelor,6.78297056322816,Low,Yes,Low
+29224.170802696302,25,Male,32.0,Yes,Retail,Not Promoted,West,6,Bachelor,6.706723105394709,Moderate,Yes,High
+16203.343996569201,44,Male,88.0,No,Wholesale,Not Promoted,West,9,Bachelor,2.0508485752968397,High,No,Low
+21994.807778334616,34,Male,15.0,Yes,Wholesale,Promoted,West,6,Master,,Low,No,High
+22103.948295445884,56,Female,73.0,No,Wholesale,Promoted,North,24,Bachelor,10.0,High,No,High
+17888.647711344536,39,Male,46.0,No,Retail,Not Promoted,East,7,Bachelor,6.112599747272789,Moderate,Yes,Low
+27727.00212226058,22,Female,69.0,Yes,Wholesale,Not Promoted,North,0,Bachelor,9.063586127078883,Moderate,Yes,Medium
+34886.2373767071,44,Male,73.0,Yes,Retail,Promoted,South,11,Bachelor,10.0,Moderate,No,High
+19554.7113380875,48,Male,91.0,Yes,Wholesale,Not Promoted,East,16,Bachelor,,Low,Yes,Medium
+23380.50791312511,51,Male,30.0,Yes,Wholesale,Not Promoted,East,18,High School,9.755152671438715,Low,Yes,Medium
+,46,Male,21.0,Yes,Online,Not Promoted,East,20,Master,1.015446773453438,High,No,Low
+23006.03656543009,55,Female,55.0,Yes,Online,Not Promoted,West,15,Bachelor,8.511206694599458,Moderate,Yes,High
+,53,Male,8.0,Yes,Wholesale,Not Promoted,North,23,High School,5.272871772155453,High,Yes,High
+14979.697853775928,38,Male,46.0,Yes,Wholesale,Promoted,South,2,Bachelor,6.381110573118981,Low,Yes,High
+21382.404896583623,29,Female,88.0,No,Online,Not Promoted,West,2,High School,1.6194927833806725,Low,Yes,Low
+20221.719538993508,28,Female,11.0,No,Online,Not Promoted,South,0,Bachelor,1.6277016636343697,Moderate,Yes,Low
+16511.2194607353,48,Female,62.0,No,Retail,Not Promoted,North,16,Bachelor,4.575690112864665,High,No,Medium
+25592.400597501033,36,Female,86.0,Yes,Retail,Not Promoted,North,7,Bachelor,1.0,Low,Yes,Low
+35000.0,57,Female,8.0,Yes,Online,Not Promoted,South,24,Bachelor,10.0,Moderate,Yes,High
+25600.448388798013,46,Male,38.0,Yes,Online,Promoted,East,18,Master,3.5872952968682457,Moderate,Yes,High
+22845.68925725521,57,Male,3.0,Yes,Retail,Not Promoted,West,19,High School,10.0,High,No,High
+26209.47943153118,59,Female,90.0,No,Retail,Not Promoted,South,21,Bachelor,1.0,High,Yes,Low
+24506.27915235243,34,Female,12.0,No,Wholesale,Not Promoted,East,8,Master,4.522098736754695,Moderate,Yes,Low
+13901.370631228503,50,Male,100.0,No,Retail,Not Promoted,North,21,Bachelor,1.0,Moderate,Yes,Low
+28589.250929396436,46,Female,64.0,Yes,Retail,Promoted,South,14,Bachelor,10.0,Moderate,No,High
+18809.097776979586,44,Female,75.0,Yes,Online,Promoted,North,12,Bachelor,5.294642638007627,High,No,High
+16530.222894567283,40,Female,85.0,No,Online,Not Promoted,East,8,High School,5.71186386331151,Moderate,No,Low
+24843.34304076944,59,Female,,No,Wholesale,Not Promoted,West,20,Bachelor,1.0,Moderate,Yes,Low
+16114.723949768482,56,Male,96.0,No,Wholesale,Not Promoted,South,20,Master,7.74469899195131,Moderate,Yes,High
+,49,Female,98.0,No,Wholesale,Not Promoted,West,14,Master,9.659322735294849,Moderate,Yes,High
+27033.69568398765,47,Male,34.0,Yes,Wholesale,Not Promoted,East,14,Bachelor,7.944385414371241,High,Yes,High
+25218.57654728315,23,Female,17.0,Yes,Wholesale,Promoted,North,0,Bachelor,8.15316123869151,High,Yes,High
+13273.336414480396,29,Female,46.0,No,Retail,Not Promoted,South,2,High School,1.0,Moderate,No,Low
+35000.0,39,Female,42.0,Yes,Wholesale,Not Promoted,South,16,High School,10.0,Moderate,No,High
+21138.443962783662,27,Female,21.0,No,Wholesale,Not Promoted,East,0,High School,1.0846560787321626,Moderate,No,Medium
+17772.587155640238,36,Male,86.0,No,Retail,Promoted,North,8,Master,2.9569440988307854,Moderate,Yes,Medium
+15268.25379535868,37,Male,78.0,No,Wholesale,Not Promoted,South,9,Bachelor,9.9438850165358,Moderate,No,Medium
+21502.737374929144,22,Male,61.0,Yes,Online,Not Promoted,South,1,High School,9.082751899007373,Moderate,Yes,High
+27202.48995067054,55,Male,26.0,No,Retail,Not Promoted,North,25,Bachelor,3.0615956042201087,Moderate,Yes,High
+10000.0,38,Male,45.0,No,Retail,Not Promoted,West,14,High School,5.2379760564878595,Low,Yes,Low
+22619.556266606756,47,Female,14.0,No,Retail,Not Promoted,North,14,High School,1.0,High,Yes,Low
+19902.88667336625,33,Male,8.0,No,Wholesale,Not Promoted,North,2,High School,8.979300585106845,Moderate,Yes,Medium
+20625.7897175951,46,Male,90.0,Yes,Online,Not Promoted,South,12,Bachelor,4.631136851479864,Low,No,High
+17189.920530083265,30,Female,100.0,No,Online,Not Promoted,East,0,High School,5.257636551985682,Low,No,Low
+21575.201796641966,45,Female,,No,Wholesale,Not Promoted,East,12,Bachelor,6.090366128478948,High,No,Low
+23420.707401741038,28,Female,13.0,No,Wholesale,Not Promoted,North,3,Bachelor,5.963378177306356,Moderate,Yes,Low
+,40,Female,32.0,No,Online,Not Promoted,East,6,Bachelor,6.694775119462438,Low,No,Low
+26707.81265860261,42,Male,82.0,No,Retail,Not Promoted,North,15,Master,9.150721699118318,Low,Yes,Medium
+21063.16331883835,28,Female,75.0,No,Online,Not Promoted,East,0,Bachelor,1.8919434534365838,Low,No,Medium
+26508.390758545218,31,Male,81.0,No,Wholesale,Not Promoted,North,4,High School,2.51926533302883,Moderate,Yes,Low
+19549.528918808333,35,Male,54.0,No,Retail,Promoted,West,5,High School,10.0,Moderate,Yes,High
+23806.172520554963,49,Female,89.0,No,Online,Not Promoted,West,16,Bachelor,7.58368784633109,Moderate,No,Medium
+26743.396202510332,54,Male,77.0,Yes,Retail,Not Promoted,North,22,Master,8.81148419173539,Moderate,No,Medium
+26503.378748502713,26,Male,4.0,Yes,Retail,Promoted,East,4,Bachelor,5.97095027102386,High,Yes,High
+31465.024080503128,24,Female,36.0,Yes,Online,Not Promoted,East,0,Bachelor,10.0,Moderate,No,High
+22490.29314741419,51,Male,,No,Online,Not Promoted,West,19,Bachelor,2.2518020159513483,Low,Yes,Medium
+18812.63235931648,26,Female,94.0,No,Retail,Not Promoted,West,2,High School,7.3704467030153005,High,Yes,Low
+15776.270576788684,39,Female,81.0,No,Wholesale,Not Promoted,East,0,Bachelor,4.055721548765439,Low,Yes,Low
+16966.364173768638,23,Female,22.0,No,Online,Not Promoted,West,0,Master,2.673937430350959,Moderate,Yes,Low
+23499.359780056904,52,Female,4.0,Yes,Online,Not Promoted,West,21,Bachelor,6.377335505598598,Moderate,Yes,High
+19081.47383291014,46,Male,44.0,Yes,Retail,Not Promoted,East,15,Bachelor,6.870953571556137,Moderate,Yes,Medium
+25133.162861040197,33,Male,1.0,Yes,Retail,Promoted,West,9,Master,6.310153157004649,Moderate,Yes,High
+25144.556928837126,36,Female,81.0,No,Online,Not Promoted,South,6,High School,9.484951209184073,Low,Yes,Medium
+19693.5766934331,55,Male,40.0,Yes,Online,Not Promoted,North,19,Bachelor,5.381420419340926,Low,Yes,Medium
+22697.509969629496,24,Male,26.0,Yes,Online,Promoted,West,2,Bachelor,9.288731905741233,High,Yes,High
+12414.805740982001,50,Male,78.0,Yes,Online,Not Promoted,North,23,Bachelor,2.1062088967575763,High,No,Medium
+21051.777670529304,33,Male,,No,Retail,Not Promoted,West,10,High School,2.1132846021467806,Low,Yes,Low
+26395.191733762174,49,Female,54.0,Yes,Online,Not Promoted,South,22,Master,4.627472019575498,Moderate,Yes,High
+19233.921106716145,39,Female,,Yes,Online,Promoted,East,6,Master,10.0,Moderate,No,High
+21949.87323896409,29,Male,77.0,Yes,Retail,Not Promoted,East,6,Bachelor,2.806589285068435,Moderate,Yes,Medium
+21722.281154519613,26,Female,82.0,No,Retail,Not Promoted,East,4,Bachelor,2.8421203289159234,Moderate,Yes,Medium
+22274.19416555098,27,Male,43.0,No,Wholesale,Promoted,East,6,High School,5.5642425955996,Moderate,Yes,High
+15802.923332464892,33,Male,22.0,Yes,Online,Not Promoted,East,9,Bachelor,2.168758540982515,Moderate,No,Low
+35000.0,57,Female,13.0,Yes,Wholesale,Promoted,South,25,Bachelor,8.97975223915288,High,No,High
+35000.0,50,Female,13.0,No,Online,Promoted,South,19,Bachelor,9.51953267278314,High,No,Medium
+20523.498014156914,51,Male,93.0,No,Retail,Promoted,East,19,Bachelor,1.0,Low,No,Low
+,59,Male,19.0,Yes,Online,Not Promoted,North,25,Bachelor,1.0,Low,No,Low
+25734.55321435166,30,Female,14.0,Yes,Wholesale,Not Promoted,South,4,High School,4.963780787821929,High,No,High
+28022.722789147418,54,Male,83.0,No,Online,Not Promoted,North,24,High School,4.9375956168046935,Low,Yes,Low
+22943.077446977593,38,Male,34.0,Yes,Online,Not Promoted,East,6,High School,2.728360147778008,High,Yes,Medium
+16119.183543672225,45,Male,83.0,No,Wholesale,Promoted,West,14,Master,3.7379219722953927,High,Yes,Low
+11301.438459280556,33,Female,62.0,Yes,Retail,Not Promoted,East,7,High School,8.972658935047088,Moderate,No,Medium
+23583.178456794263,51,Male,78.0,Yes,Wholesale,Promoted,South,19,Master,6.538843036941337,Moderate,No,High
+30928.802335957476,29,Female,59.0,Yes,Online,Promoted,South,7,Master,5.797499775044119,Low,Yes,High
+30072.91829419636,44,Female,24.0,No,Online,Not Promoted,North,16,Bachelor,6.6545862481864475,Low,Yes,Low
+16235.829589972589,55,Female,44.0,No,Wholesale,Promoted,South,21,High School,8.044352547710762,Moderate,Yes,High
+28115.440896005875,57,Male,79.0,Yes,Online,Not Promoted,East,20,High School,1.8078231492317058,Moderate,Yes,Medium
+27817.76508882629,47,Female,33.0,Yes,Wholesale,Not Promoted,North,18,High School,4.397937446343238,Moderate,No,High
+16196.523469332136,44,Female,29.0,No,Online,Not Promoted,West,9,Bachelor,6.722121159066917,Moderate,Yes,Low
+,50,Female,65.0,Yes,Wholesale,Not Promoted,West,19,Master,1.719675585093957,High,Yes,Medium
+13790.917276976645,47,Female,88.0,No,Online,Not Promoted,North,12,Bachelor,1.0,Moderate,Yes,Low
+25224.301410351192,55,Male,88.0,No,Wholesale,Not Promoted,North,15,Bachelor,7.40423669694737,Moderate,No,Low
+23859.074908717914,40,Male,53.0,Yes,Retail,Not Promoted,North,11,High School,1.6929433868239054,Moderate,Yes,Medium
+24246.527795056078,60,Male,26.0,No,Online,Not Promoted,East,18,Bachelor,6.135202028492012,Moderate,No,Low
+27787.0348479815,27,Male,34.0,Yes,Wholesale,Promoted,East,0,Master,5.302327176635739,High,Yes,High
+20768.666676913595,32,Male,22.0,Yes,Wholesale,Not Promoted,East,5,High School,10.0,Moderate,No,High
+29666.670393514505,59,Male,27.0,Yes,Retail,Promoted,East,23,Bachelor,5.7968829345472095,Moderate,Yes,High
+18635.144520318918,43,Female,52.0,No,Online,Not Promoted,West,15,Master,3.236743586600906,High,Yes,Low
+22300.22202891806,49,Male,97.0,Yes,Retail,Not Promoted,East,14,High School,6.90450556587325,Low,Yes,High
+22307.063914753842,32,Female,35.0,Yes,Online,Not Promoted,South,6,Bachelor,10.0,Moderate,Yes,High
+19594.527782448284,38,Female,7.0,Yes,Online,Not Promoted,East,10,Bachelor,4.238665799453761,Moderate,No,High
+18446.302250553796,23,Male,70.0,Yes,Wholesale,Promoted,South,0,Master,9.248745115130859,Moderate,No,High
+22084.59660192569,27,Female,79.0,Yes,Retail,Not Promoted,North,0,Master,1.2982123864643853,Moderate,No,Low
+31134.506389968177,49,Male,8.0,Yes,Wholesale,Promoted,South,13,Bachelor,7.815571475665142,Moderate,Yes,High
+32623.640031394927,49,Female,2.0,Yes,Online,Promoted,North,18,Master,4.597536564634364,High,Yes,High
+19923.62592167736,29,Female,99.0,No,Wholesale,Not Promoted,South,0,Master,8.242091217274693,Moderate,No,Medium
+23202.72680535766,46,Male,19.0,Yes,Wholesale,Not Promoted,West,13,High School,2.8567707485423357,Moderate,Yes,Low
+23212.265352509366,44,Female,32.0,Yes,Wholesale,Not Promoted,South,16,Master,9.696210008921842,Moderate,Yes,High
+22744.946200083716,27,Male,1.0,Yes,Retail,Not Promoted,West,1,Bachelor,5.919368627876867,High,No,Medium
+26781.869344975887,59,Male,,Yes,Retail,Not Promoted,West,25,High School,5.029535901346781,Moderate,No,Medium
+31909.4203745817,56,Female,89.0,Yes,Retail,Not Promoted,South,20,Bachelor,9.949860844803975,High,Yes,Medium
+25022.250310353007,46,Female,53.0,Yes,Online,Not Promoted,East,9,High School,6.096022680586308,High,Yes,Medium
+26271.559534686545,24,Female,48.0,Yes,Online,Promoted,East,1,Bachelor,10.0,High,Yes,High
+11132.037628360147,54,Female,75.0,No,Online,Not Promoted,South,13,High School,1.0,Low,No,Low
+26143.036089018962,36,Male,,Yes,Wholesale,Not Promoted,North,4,Bachelor,7.803490261964695,Low,No,High
+34157.04763110759,52,Male,62.0,Yes,Online,Not Promoted,North,11,Bachelor,10.0,Moderate,Yes,High
+,58,Male,92.0,Yes,Retail,Not Promoted,East,24,High School,7.886442220708778,Moderate,Yes,Low
+20949.689329256427,25,Male,54.0,No,Retail,Not Promoted,North,0,Bachelor,5.666695845012272,High,Yes,Medium
+10000.0,30,Male,14.0,No,Online,Not Promoted,West,8,High School,1.0,Moderate,Yes,Low
+27485.6532009008,45,Male,85.0,Yes,Retail,Not Promoted,East,16,Master,7.223921415825767,High,No,High
+,41,Male,23.0,No,Retail,Not Promoted,South,8,Bachelor,1.0484864839178223,Moderate,Yes,Low
+29872.867709958875,44,Male,,Yes,Wholesale,Not Promoted,South,11,High School,9.076583589641057,Moderate,Yes,High
+25130.679987903328,40,Female,47.0,No,Wholesale,Promoted,East,15,Bachelor,2.395574974113767,High,No,Medium
+27475.844267657627,52,Male,97.0,Yes,Wholesale,Not Promoted,East,17,Bachelor,10.0,Moderate,Yes,High
+26536.110792529682,52,Male,65.0,Yes,Wholesale,Not Promoted,South,18,Bachelor,10.0,Moderate,No,High
+,51,Male,5.0,Yes,Retail,Not Promoted,South,16,Bachelor,10.0,High,Yes,High
+30174.672783847232,52,Female,15.0,Yes,Online,Not Promoted,North,16,Master,,Moderate,Yes,High
+21778.993870315266,35,Female,50.0,No,Retail,Not Promoted,North,11,Bachelor,8.432118724396808,High,Yes,Medium
+30648.719579337812,48,Male,34.0,No,Online,Not Promoted,North,17,Bachelor,2.361070985732095,Low,No,Low
+19435.471973707008,48,Female,57.0,Yes,Wholesale,Promoted,East,16,Bachelor,7.714454032231732,Low,Yes,Medium
+22755.692198591354,29,Male,8.0,Yes,Wholesale,Not Promoted,West,1,Master,10.0,Moderate,Yes,High
+23470.53453147327,47,Male,89.0,No,Retail,Not Promoted,South,16,Bachelor,1.7575335105413892,Low,Yes,Low
+24195.696329240516,47,Female,99.0,Yes,Wholesale,Promoted,West,10,Master,5.950688953455219,Low,Yes,High
+22265.79693060515,45,Female,93.0,Yes,Wholesale,Not Promoted,West,15,High School,4.933464750799902,High,Yes,Medium
+17701.776735550626,24,Male,38.0,Yes,Wholesale,Not Promoted,North,1,Bachelor,,Moderate,No,Medium
+23703.175502683807,37,Male,13.0,Yes,Retail,Not Promoted,West,8,Master,1.0,Low,No,Low
+11418.126953216279,38,Female,,Yes,Retail,Not Promoted,East,11,Bachelor,5.491163008582733,High,No,Medium
+23099.487109294714,35,Female,1.0,Yes,Online,Not Promoted,South,9,High School,10.0,Moderate,Yes,High
+23696.722619151296,50,Male,,Yes,Wholesale,Not Promoted,South,19,Master,6.71121809930283,Moderate,Yes,Medium
+33584.416892862355,49,Male,70.0,Yes,Wholesale,Not Promoted,South,14,Bachelor,8.561874377407317,High,Yes,Medium
+,54,Female,2.0,Yes,Wholesale,Not Promoted,South,17,High School,2.9464967265508157,Moderate,Yes,Low
+23411.69075226171,23,Male,44.0,No,Retail,Not Promoted,North,1,High School,6.807385062854323,Low,Yes,Low
+17842.084096444192,39,Female,31.0,No,Wholesale,Not Promoted,West,11,Bachelor,7.593061461524508,Low,No,Medium
+21739.62609999231,46,Female,73.0,No,Online,Not Promoted,South,15,Bachelor,3.6284682780816224,Moderate,Yes,Low
+24768.45515806728,46,Male,90.0,Yes,Online,Not Promoted,West,10,Bachelor,1.8796120938247536,Moderate,No,Low
+25959.22652644539,54,Female,8.0,Yes,Online,Not Promoted,North,20,Bachelor,5.456205953175914,High,Yes,Medium
+25666.525613173617,57,Female,98.0,Yes,Wholesale,Not Promoted,South,21,Master,7.165547425154771,Moderate,No,High
+26790.45628330697,49,Female,45.0,Yes,Online,Not Promoted,East,17,Master,9.871612601284589,High,Yes,High
+26423.066613606617,48,Female,82.0,No,Retail,Not Promoted,East,18,High School,3.5665101007552042,Low,No,Low
+21137.677346340726,24,Female,21.0,No,Wholesale,Not Promoted,North,2,Master,6.691011243710181,Moderate,Yes,Medium
+20893.85298791137,28,Female,60.0,Yes,Wholesale,Not Promoted,East,1,High School,5.279148241483464,High,Yes,High
+30211.85677853602,49,Male,21.0,Yes,Online,Not Promoted,North,13,Bachelor,9.714896215422055,High,No,High
+22432.46461376082,60,Male,6.0,No,Online,Promoted,East,19,Master,10.0,Moderate,Yes,High
+17845.426988842944,42,Male,30.0,Yes,Wholesale,Not Promoted,North,11,High School,2.946062608395108,Moderate,Yes,Medium
+21734.044878050445,52,Male,68.0,Yes,Wholesale,Promoted,North,24,Master,5.803553045938233,High,No,High
+28870.85762700728,47,Male,62.0,Yes,Retail,Not Promoted,West,15,Bachelor,2.9599332772513214,Moderate,Yes,Medium
+31762.171934261256,54,Male,50.0,Yes,Online,Not Promoted,North,16,High School,8.82932832587119,Low,No,Medium
+30006.68790261542,59,Female,71.0,No,Online,Not Promoted,North,19,Bachelor,4.068837467154978,Moderate,No,Medium
+19421.245125390138,22,Male,24.0,Yes,Retail,Not Promoted,West,0,Master,6.276229184490862,High,No,Low
+13479.070207577537,29,Female,89.0,No,Retail,Not Promoted,North,7,Bachelor,3.9712352207664736,High,Yes,Low
+23077.867994849414,47,Female,31.0,No,Online,Not Promoted,West,14,High School,4.662558892310968,High,Yes,Medium
+15857.374730546017,31,Male,11.0,Yes,Wholesale,Not Promoted,West,5,Bachelor,7.406798344561848,High,No,Low
+12529.404655419421,35,Female,96.0,Yes,Retail,Not Promoted,East,14,Master,4.8971186045803305,Low,Yes,Low
+26202.637210929865,42,Male,78.0,No,Wholesale,Not Promoted,North,13,High School,5.243402234986345,Moderate,Yes,Low
+23057.695962023194,38,Male,16.0,No,Retail,Not Promoted,West,10,High School,,High,No,Low
+27982.670825648187,46,Male,42.0,Yes,Wholesale,Not Promoted,South,10,Master,9.152381132924395,High,Yes,High
+27273.157601805775,52,Male,99.0,Yes,Wholesale,Not Promoted,South,19,Master,6.184575041653204,Low,Yes,High
+17089.600769639957,49,Male,82.0,No,Retail,Not Promoted,East,10,Bachelor,3.770218418604893,Moderate,No,Low
+18844.745349261324,51,Male,75.0,Yes,Retail,Not Promoted,South,16,Bachelor,5.035779961793665,Moderate,Yes,Medium
+21486.377334250625,28,Male,,Yes,Wholesale,Not Promoted,East,4,Bachelor,,Low,Yes,High
+28916.301963381033,51,Female,36.0,No,Retail,Not Promoted,South,16,Bachelor,10.0,High,No,High
+29520.659498417033,54,Male,94.0,Yes,Online,Not Promoted,North,16,High School,10.0,Low,No,High
+17701.309165083334,33,Male,58.0,No,Wholesale,Not Promoted,East,1,Bachelor,1.0,Low,Yes,Low
+16792.601149476315,26,Female,75.0,No,Retail,Promoted,North,0,Master,4.382529723643237,Low,No,Medium
+26462.111054426226,36,Male,33.0,No,Online,Not Promoted,North,16,Master,5.4923748107965205,Moderate,Yes,High
+28949.449654504533,40,Male,77.0,Yes,Wholesale,Not Promoted,North,9,Bachelor,9.111853271978326,Moderate,Yes,High
+16874.18793657586,59,Female,42.0,Yes,Retail,Not Promoted,West,25,High School,10.0,Low,Yes,High
+16158.746164196516,32,Female,31.0,No,Retail,Not Promoted,East,11,Bachelor,1.0,High,No,Low
+21905.212101098175,47,Male,100.0,No,Retail,Not Promoted,South,15,High School,1.6287285958987967,Moderate,Yes,Low
+18761.946846188453,23,Female,79.0,No,Wholesale,Not Promoted,North,0,Master,1.0,Moderate,Yes,Low
+22204.003890305772,33,Female,36.0,Yes,Wholesale,Promoted,North,9,High School,7.417989071715084,Moderate,No,High
+21457.55379890012,48,Male,77.0,No,Retail,Not Promoted,West,13,High School,6.495438321691374,High,Yes,Low
+16301.208681640497,32,Female,26.0,No,Retail,Not Promoted,West,10,Master,7.9464317193675935,Moderate,Yes,Medium
+27862.55863569107,32,Male,67.0,Yes,Retail,Not Promoted,North,1,Master,6.308592814873078,Moderate,No,High
+21847.48065175213,24,Male,86.0,No,Online,Not Promoted,South,0,Bachelor,1.995264535173829,High,No,Medium
+14759.606793878796,38,Female,12.0,No,Online,Not Promoted,South,7,Master,3.996659461800917,High,Yes,Low
+24773.932606228813,49,Female,66.0,Yes,Wholesale,Promoted,South,15,High School,10.0,High,Yes,High
+18402.283987224502,56,Male,35.0,No,Online,Not Promoted,West,21,Bachelor,3.616040673050866,High,No,High
+28660.196033268447,54,Male,22.0,Yes,Retail,Not Promoted,North,19,Master,4.506333197747493,Moderate,Yes,High
+17883.584069899804,43,Male,29.0,No,Online,Not Promoted,South,18,High School,7.275728886049729,High,Yes,Low
+20884.445578315714,42,Female,,No,Online,Not Promoted,East,9,Master,5.765694438408115,Moderate,Yes,Low
+25844.644419877877,30,Male,52.0,Yes,Wholesale,Promoted,North,9,Master,6.800524987804224,Low,No,High
+14754.164850609275,37,Male,94.0,Yes,Online,Not Promoted,North,12,Master,1.0,Moderate,Yes,Low
+30294.30528051356,60,Male,36.0,Yes,Online,Not Promoted,North,25,Bachelor,,Moderate,Yes,High
+19333.38214549287,33,Female,11.0,Yes,Wholesale,Not Promoted,South,3,Bachelor,8.026755528032243,High,No,Medium
+16749.89083607852,26,Female,39.0,No,Online,Not Promoted,North,2,Bachelor,,High,No,Low
+21122.138839266256,51,Male,56.0,No,Retail,Not Promoted,North,20,Bachelor,1.2486920802161756,Low,Yes,Low
+20254.185141847345,40,Female,98.0,Yes,Wholesale,Not Promoted,East,11,High School,6.892822548652161,Low,Yes,High
+18426.529820906107,23,Female,96.0,Yes,Retail,Promoted,West,0,Master,4.878356715551992,High,No,High
+26951.252171543467,54,Female,25.0,No,Online,Not Promoted,East,22,Bachelor,,Moderate,Yes,Medium
+33534.43283171255,40,Female,64.0,Yes,Retail,Promoted,North,11,Master,9.912340919008276,Moderate,Yes,High
+19763.16459801029,52,Male,80.0,No,Retail,Not Promoted,South,16,Master,,Moderate,Yes,Low
+20391.570225520023,50,Male,58.0,No,Wholesale,Not Promoted,South,17,Bachelor,6.583587146324481,Moderate,Yes,High
+14058.105530897465,35,Male,79.0,Yes,Retail,Not Promoted,North,5,High School,7.718862193044913,Moderate,Yes,Low
+14240.323442108282,48,Female,54.0,Yes,Retail,Not Promoted,North,20,Bachelor,6.682521544946325,Moderate,Yes,Medium
+14738.618320980982,60,Female,89.0,No,Wholesale,Not Promoted,East,19,Bachelor,5.222797163619404,Moderate,No,Low
+,57,Female,19.0,Yes,Retail,Not Promoted,North,21,Bachelor,10.0,High,Yes,High
+24389.73122294222,29,Male,62.0,No,Wholesale,Not Promoted,West,4,High School,1.0,High,Yes,Low
+,24,Male,17.0,Yes,Retail,Not Promoted,North,0,Master,9.129524917683874,Moderate,No,High
+28649.955873810395,42,Male,33.0,Yes,Wholesale,Promoted,West,11,High School,10.0,High,Yes,High
+29166.105000596675,48,Female,97.0,No,Retail,Not Promoted,North,15,Bachelor,10.0,Low,Yes,High
+23500.05243566859,48,Female,75.0,Yes,Retail,Not Promoted,East,11,Master,8.505444162209168,Moderate,Yes,Medium
+25698.493614171035,55,Female,30.0,Yes,Wholesale,Not Promoted,East,19,Bachelor,2.4154826129102616,High,Yes,Medium
+22331.104759182625,26,Male,14.0,Yes,Online,Not Promoted,North,7,Master,6.21574701194365,Moderate,Yes,High
+19370.95677221381,32,Female,58.0,No,Online,Not Promoted,North,5,Master,4.56508547635069,High,No,Medium
+17573.452465755232,52,Female,30.0,No,Wholesale,Not Promoted,North,21,Bachelor,4.702828611695404,Low,No,Low
+27113.03520137465,26,Female,66.0,No,Wholesale,Not Promoted,West,8,Bachelor,6.127639751439134,High,Yes,Medium
+22584.73886575171,57,Male,72.0,No,Online,Not Promoted,North,22,Master,8.351674571033342,High,Yes,Medium
+25535.81056855104,32,Male,63.0,No,Wholesale,Not Promoted,North,10,Master,3.070751622428581,High,No,Medium
+17869.83985270046,28,Female,88.0,Yes,Retail,Not Promoted,South,7,Bachelor,8.811296417703826,High,No,High
+25911.30830722235,53,Female,24.0,No,Online,Not Promoted,North,20,Master,7.8850694324583,Moderate,Yes,Low
+20366.14383255499,36,Female,99.0,No,Retail,Promoted,North,3,Master,1.866628685071265,High,Yes,Medium
+23827.224329270062,53,Female,3.0,No,Online,Not Promoted,North,14,Bachelor,7.5745698547816875,Low,No,Low
+22787.393908035112,24,Female,99.0,Yes,Online,Not Promoted,South,4,Master,10.0,Low,No,High
+21030.769425918814,35,Female,72.0,No,Retail,Not Promoted,South,8,Bachelor,5.420185501098048,High,No,Low
+23727.186767419546,34,Male,94.0,No,Retail,Not Promoted,South,8,Bachelor,8.282804414578017,Moderate,Yes,Medium
+26710.726128215123,46,Male,64.0,Yes,Online,Not Promoted,East,13,High School,10.0,Moderate,No,High
+16096.829557320474,29,Male,98.0,No,Retail,Not Promoted,North,5,Bachelor,2.8738114047418897,High,Yes,Low
+30005.851986515634,40,Male,45.0,Yes,Online,Not Promoted,East,12,Master,7.944045841175888,High,Yes,Medium
+19530.744349255594,51,Female,89.0,No,Retail,Not Promoted,South,17,Master,3.3544824700484055,High,Yes,Low
+,41,Female,92.0,No,Online,Not Promoted,West,11,Master,1.6789917155787477,Moderate,Yes,Medium
+13049.330905408711,42,Female,2.0,No,Online,Not Promoted,West,11,Bachelor,7.773659698887153,Moderate,No,Low
+23677.3228777885,39,Male,78.0,No,Wholesale,Not Promoted,East,5,Bachelor,7.826988039311955,Moderate,Yes,High
+28875.034122752135,56,Female,70.0,No,Wholesale,Not Promoted,East,21,Bachelor,9.914415456691545,Moderate,No,High
+25214.64381649434,35,Female,42.0,No,Wholesale,Not Promoted,North,3,High School,6.814046406991718,Low,Yes,Medium
+24313.35546965136,53,Female,20.0,No,Online,Not Promoted,West,21,Master,7.00513318561177,High,Yes,Low
+13432.350519134552,27,Male,29.0,No,Wholesale,Not Promoted,South,1,Bachelor,5.459576536947144,Low,No,Medium
+23342.55922343115,28,Male,7.0,No,Online,Not Promoted,South,8,High School,8.051999719807355,High,Yes,High
+16818.963334977667,24,Female,58.0,No,Retail,Not Promoted,West,0,Master,,Low,No,Low
+13426.168320333738,32,Female,58.0,Yes,Retail,Promoted,East,0,Bachelor,10.0,Moderate,No,High
+22012.151426585355,51,Male,99.0,Yes,Retail,Not Promoted,East,21,Bachelor,3.038322104984749,Moderate,Yes,Medium
+23167.878341551925,53,Male,,No,Wholesale,Not Promoted,South,16,Bachelor,3.471901075736943,Moderate,Yes,Low
+26036.74428402219,44,Male,,No,Retail,Not Promoted,East,9,Master,1.9385384521681335,Low,Yes,Low
+23558.801273523804,50,Female,44.0,Yes,Online,Promoted,North,20,High School,4.245754270713898,High,Yes,High
+10000.0,50,Female,88.0,No,Wholesale,Not Promoted,East,17,High School,4.054053912648827,Moderate,Yes,Low
+18997.591216875175,27,Female,48.0,No,Retail,Not Promoted,East,2,Bachelor,3.098612569669858,Moderate,No,Medium
+24115.269012344874,46,Female,29.0,Yes,Online,Not Promoted,South,13,Bachelor,8.029353854579252,Moderate,Yes,High
+21451.239045813978,36,Female,22.0,Yes,Retail,Promoted,North,6,High School,4.597081764418185,High,No,High
+27374.369439632545,30,Male,51.0,Yes,Retail,Not Promoted,East,4,High School,6.535856084869755,Low,Yes,High
+25427.127942065763,29,Female,98.0,No,Retail,Not Promoted,South,5,Bachelor,1.0187033661969824,Low,Yes,Low
+18272.264045701006,34,Male,77.0,Yes,Retail,Not Promoted,North,13,Master,9.01439112705479,High,No,Medium
+20188.494362162957,47,Female,98.0,Yes,Retail,Not Promoted,West,19,High School,,Moderate,Yes,Medium
+16530.66230766477,36,Female,97.0,No,Online,Not Promoted,South,8,Bachelor,2.1382828495264334,Low,Yes,Low
+22481.971498370003,60,Male,85.0,Yes,Online,Not Promoted,North,22,Bachelor,8.779151174162536,High,Yes,High
+20845.208164250016,46,Male,17.0,Yes,Retail,Not Promoted,South,14,High School,5.759140736273644,Moderate,Yes,Low
+,57,Female,49.0,No,Online,Not Promoted,South,22,Master,2.5440716851545204,Low,No,Low
+32281.34552014561,45,Male,74.0,No,Wholesale,Promoted,South,14,Bachelor,6.65325954639316,High,Yes,Medium
+10066.351348861976,56,Female,26.0,Yes,Wholesale,Not Promoted,North,16,Bachelor,1.0,Low,Yes,Low
+24651.255321210974,50,Female,47.0,No,Wholesale,Not Promoted,South,16,Bachelor,9.744224630157735,High,Yes,Medium
+17828.0048221009,50,Female,53.0,No,Wholesale,Not Promoted,East,15,Master,3.471009557739177,Moderate,No,Low
+27789.129472453897,50,Female,84.0,No,Wholesale,Not Promoted,East,18,Bachelor,3.642638065406288,Moderate,Yes,High
+25257.56603537942,42,Male,93.0,No,Retail,Not Promoted,North,9,High School,7.988335553928291,High,Yes,Medium
+22376.811330355464,29,Male,8.0,Yes,Wholesale,Not Promoted,North,4,Bachelor,8.214932713983524,Moderate,No,Medium
+35000.0,40,Male,12.0,Yes,Retail,Not Promoted,West,11,Master,10.0,Moderate,Yes,High
+10000.0,37,Female,95.0,Yes,Wholesale,Not Promoted,South,12,Bachelor,7.575780413499659,Moderate,Yes,Low
+32670.673781414516,33,Female,2.0,Yes,Online,Not Promoted,South,9,Bachelor,2.810384352203851,High,Yes,Medium
+23669.317413448327,39,Male,91.0,Yes,Retail,Not Promoted,South,9,Master,3.8607772294547447,High,Yes,High
+22775.72794895986,23,Female,47.0,Yes,Retail,Promoted,East,3,Bachelor,1.8900473845767696,High,Yes,Low
+29776.063328444838,34,Female,50.0,No,Wholesale,Not Promoted,East,9,Bachelor,6.6086064678642575,Moderate,No,Medium
+18378.789771869597,37,Female,8.0,No,Online,Promoted,North,12,Bachelor,3.861549364082659,High,Yes,Medium
+20586.200534087417,23,Male,32.0,Yes,Online,Not Promoted,West,0,Bachelor,5.827515272981812,Low,Yes,Medium
+16146.048495534618,44,Female,65.0,No,Wholesale,Not Promoted,West,16,Bachelor,1.0,High,No,Low
+21350.464042099447,59,Male,77.0,Yes,Online,Not Promoted,East,23,High School,6.59000903633321,Moderate,No,Medium
+17179.510529089064,22,Male,39.0,Yes,Wholesale,Promoted,West,0,High School,10.0,Moderate,Yes,High
+19871.294623673457,24,Female,65.0,No,Retail,Not Promoted,South,2,High School,2.955902669716634,Low,Yes,Low
+18085.503535755874,46,Female,86.0,No,Wholesale,Not Promoted,North,16,Bachelor,6.7840682887288075,Low,Yes,Medium
+17468.194370453857,51,Male,85.0,No,Wholesale,Promoted,North,18,Master,5.101849525980756,Moderate,Yes,Medium
+23024.006830920844,46,Male,60.0,No,Online,Not Promoted,East,11,Bachelor,5.407969923192927,Moderate,No,High
+24853.515444451445,28,Female,31.0,Yes,Retail,Not Promoted,North,3,Bachelor,,Low,No,Low
+17444.420535201614,31,Female,83.0,Yes,Retail,Not Promoted,North,7,Bachelor,5.783209211133982,Low,Yes,High
+15873.03797991688,42,Male,91.0,Yes,Wholesale,Not Promoted,East,17,Bachelor,1.0,High,Yes,Low
+23247.381031668472,46,Male,55.0,No,Retail,Not Promoted,West,13,Bachelor,8.685509902013365,Moderate,No,Medium
+30528.19054884383,34,Male,30.0,Yes,Wholesale,Promoted,West,11,Bachelor,9.975420361144764,Moderate,Yes,High
+12647.846760633434,35,Female,25.0,No,Retail,Not Promoted,West,11,Bachelor,4.434622613374787,Low,No,Low
+13138.078925624439,57,Male,19.0,Yes,Wholesale,Not Promoted,East,23,Bachelor,1.8883957916649035,High,Yes,Low
+23094.38283005714,27,Male,6.0,Yes,Online,Not Promoted,South,2,Bachelor,5.381928733505692,High,Yes,High
+30007.74743900373,49,Female,16.0,No,Retail,Promoted,South,11,High School,7.972486126469398,High,Yes,High
+19157.03177693187,46,Female,18.0,Yes,Retail,Not Promoted,South,15,High School,9.505255863931149,Moderate,Yes,Medium
+19991.106546449773,34,Female,86.0,No,Online,Not Promoted,East,4,Master,7.5770432551596585,High,No,Low
+24669.084531379332,46,Female,2.0,Yes,Retail,Promoted,North,15,Master,10.0,Moderate,No,High
+14850.221362547363,34,Female,33.0,No,Retail,Not Promoted,West,1,Bachelor,6.156278135638397,High,Yes,Low
+,40,Female,47.0,No,Retail,Not Promoted,West,13,Bachelor,6.059514383217204,High,Yes,Medium
+19597.651106718513,56,Female,26.0,Yes,Online,Not Promoted,South,20,Bachelor,6.056121596956005,Moderate,No,High
+12972.26012161513,42,Female,60.0,No,Wholesale,Not Promoted,North,11,Master,1.0,High,Yes,Low
+28501.314614618605,60,Female,83.0,Yes,Wholesale,Not Promoted,West,23,Bachelor,9.27681261438899,Moderate,Yes,High
+31479.437306275366,47,Male,34.0,No,Online,Not Promoted,West,16,Master,5.650248123935464,High,No,High
+16478.252637274934,58,Female,,Yes,Retail,Not Promoted,South,22,High School,1.0105950578783762,Moderate,Yes,Low
+24035.43221292674,57,Female,48.0,No,Wholesale,Promoted,South,20,Bachelor,9.581349668156172,High,No,High
+17304.263644828803,53,Male,94.0,Yes,Wholesale,Not Promoted,East,19,Bachelor,3.8103316234643616,High,No,Medium
+31322.169964933317,49,Female,3.0,No,Online,Not Promoted,South,16,Bachelor,7.676442528289526,High,Yes,Low
+,50,Male,79.0,No,Wholesale,Not Promoted,North,21,Bachelor,9.064308659380506,High,Yes,High
+21402.614760073735,22,Male,3.0,No,Retail,Not Promoted,East,0,High School,1.4772335894171795,High,No,Medium
+23879.297113441902,59,Male,87.0,Yes,Online,Not Promoted,North,22,Master,5.708400700729425,Moderate,Yes,Medium
+12384.323017480576,47,Female,46.0,Yes,Online,Not Promoted,North,14,Master,6.667067386740342,Low,No,Medium
+21940.313866815035,57,Male,17.0,No,Wholesale,Not Promoted,North,18,Bachelor,4.995274166108659,High,No,Low
+22746.05336440531,37,Male,95.0,Yes,Wholesale,Not Promoted,East,6,Bachelor,6.635512092087529,Moderate,Yes,High
+10000.0,29,Male,71.0,No,Wholesale,Not Promoted,East,3,High School,5.483778353765416,Moderate,Yes,Low
+24416.616235265545,31,Female,13.0,Yes,Online,Not Promoted,South,1,Master,5.398602552946092,Low,No,Medium
+30948.482489752045,52,Female,64.0,Yes,Wholesale,Not Promoted,West,20,Master,5.738399663101501,Moderate,Yes,Medium
+14999.630018587795,52,Male,20.0,No,Retail,Not Promoted,North,20,Master,6.442188596241694,Moderate,No,Medium
+24380.87490437558,34,Male,49.0,No,Online,Not Promoted,South,6,High School,5.886056993783239,Moderate,No,Low
+14509.936353813478,36,Male,64.0,Yes,Online,Promoted,West,7,Master,5.397042866506446,Moderate,No,High
+25602.670350753382,26,Male,47.0,Yes,Online,Not Promoted,West,3,Bachelor,6.2098844910402455,Moderate,Yes,High
+18727.090300350123,33,Female,83.0,Yes,Online,Not Promoted,East,5,Master,8.869079087604739,High,Yes,Medium
+25301.935662686665,52,Male,72.0,Yes,Retail,Not Promoted,South,9,Master,5.818380929253249,Moderate,Yes,High
+20466.79424495025,37,Female,,No,Online,Not Promoted,South,5,Bachelor,10.0,High,Yes,High
+17347.01594635872,35,Female,73.0,Yes,Wholesale,Not Promoted,South,12,Bachelor,7.907185086762523,Moderate,Yes,High
+20390.684217191094,45,Male,56.0,No,Retail,Not Promoted,South,9,Bachelor,3.940381852002308,Moderate,Yes,Low
+18200.267885489397,30,Male,43.0,Yes,Wholesale,Promoted,East,0,Master,9.991338513576563,Moderate,Yes,High
+12221.99259729029,23,Male,3.0,No,Online,Not Promoted,North,3,High School,1.0,Moderate,Yes,Low
+16720.002660860286,23,Male,32.0,No,Wholesale,Not Promoted,West,0,Master,4.9713504171089875,Moderate,Yes,Low
+21495.990905892253,33,Female,8.0,Yes,Retail,Not Promoted,North,0,Bachelor,10.0,Moderate,Yes,High
+21082.6279885071,26,Male,46.0,No,Online,Not Promoted,South,0,High School,6.566155963946487,High,Yes,High
+23232.730066714987,25,Female,87.0,Yes,Wholesale,Not Promoted,West,1,Bachelor,1.9405273691168823,Moderate,No,Medium
+,28,Female,96.0,No,Online,Not Promoted,North,5,Master,7.7644116310296685,High,Yes,Low
+21908.63453379435,22,Female,2.0,No,Online,Not Promoted,North,0,Bachelor,7.334938450392444,High,Yes,Low
+18657.84530119499,33,Female,78.0,Yes,Wholesale,Not Promoted,West,9,Bachelor,3.892926267240675,Moderate,No,High
+27871.910780574006,47,Male,50.0,Yes,Online,Not Promoted,East,17,Bachelor,5.382238568102414,Low,No,High
+17165.915071840893,23,Female,7.0,No,Wholesale,Not Promoted,South,2,Master,6.470809881474487,Moderate,No,Low
+18598.04141633348,54,Male,16.0,No,Retail,Not Promoted,North,21,High School,1.8279774642590225,High,Yes,Medium
+29952.38639692499,29,Female,24.0,Yes,Wholesale,Not Promoted,South,4,Master,9.615960953271943,Low,Yes,High
+25268.51444257899,49,Female,97.0,Yes,Retail,Promoted,East,16,Bachelor,3.8365627776880555,High,No,High
+19424.47728794017,45,Female,2.0,No,Online,Not Promoted,West,11,Bachelor,8.037981362933326,High,Yes,High
+28308.49142640516,49,Male,62.0,No,Retail,Not Promoted,East,16,High School,1.0,High,No,Low
+27134.883698741567,33,Female,18.0,Yes,Retail,Not Promoted,South,5,High School,6.974581633967484,Moderate,Yes,High
+24656.627212090698,57,Male,97.0,Yes,Online,Not Promoted,North,21,Bachelor,6.262274914049846,Moderate,Yes,Medium
+18661.56697160207,26,Male,4.0,Yes,Retail,Not Promoted,East,3,Bachelor,9.372529660535756,High,Yes,Medium
+13164.550530687691,28,Male,64.0,No,Wholesale,Not Promoted,West,5,High School,1.0,Moderate,No,Low
+26920.111023614423,43,Female,98.0,Yes,Online,Not Promoted,East,9,Master,6.42995555843717,Moderate,No,High
+27320.084074470033,48,Male,91.0,Yes,Online,Promoted,East,16,Bachelor,5.262003745269025,Low,Yes,High
+23551.37656239185,58,Male,91.0,Yes,Online,Not Promoted,East,21,Bachelor,9.761052167161154,Moderate,Yes,High
+34546.06929487722,51,Male,33.0,Yes,Retail,Not Promoted,North,17,Bachelor,10.0,Moderate,Yes,High
+26599.873297453752,23,Female,94.0,Yes,Online,Not Promoted,North,0,Bachelor,9.826714145092922,High,No,High
+17926.693413165427,34,Female,65.0,Yes,Online,Not Promoted,North,5,Master,5.414337693173549,Low,Yes,Low
+23887.81371268472,54,Male,32.0,No,Online,Not Promoted,South,19,Bachelor,1.4461209772156614,Moderate,Yes,Low
+33982.42028513129,52,Female,80.0,No,Retail,Not Promoted,West,20,Master,10.0,Moderate,Yes,High
+,32,Male,33.0,No,Wholesale,Not Promoted,North,4,Bachelor,5.2764873366159595,High,Yes,Low
+32313.558739452987,58,Female,0.0,No,Online,Promoted,West,20,Bachelor,2.4136601329850595,Moderate,Yes,Medium
+14099.122886849851,40,Male,65.0,Yes,Wholesale,Not Promoted,West,9,Master,2.829812295401381,Moderate,Yes,Low
+,48,Male,82.0,Yes,Retail,Not Promoted,West,17,Master,1.0,Moderate,Yes,Low
+22046.428690393273,44,Female,36.0,No,Wholesale,Not Promoted,South,16,Master,5.019947818066285,Low,Yes,Low
+31165.31070307859,35,Female,56.0,No,Retail,Not Promoted,East,11,Bachelor,3.290123889917573,Moderate,Yes,Low
+21834.144498867587,31,Female,84.0,Yes,Retail,Promoted,East,6,Bachelor,3.954646241593262,Low,No,Medium
+20758.082237627066,52,Male,14.0,No,Retail,Promoted,North,15,Bachelor,3.047551717344289,High,Yes,Medium
+20897.919856868924,22,Male,100.0,Yes,Retail,Not Promoted,South,1,Bachelor,,Low,Yes,High
+11860.368370255714,59,Female,100.0,No,Retail,Not Promoted,West,24,High School,4.417204047661073,Moderate,Yes,Low
+19366.841793615513,22,Female,83.0,No,Retail,Not Promoted,South,1,High School,,Low,Yes,Medium
+19434.86319695995,26,Female,42.0,Yes,Online,Not Promoted,South,4,High School,10.0,Moderate,No,High
+28157.589590524327,40,Male,39.0,No,Wholesale,Not Promoted,East,9,Master,,High,Yes,High
+17536.630201376895,43,Male,10.0,No,Retail,Not Promoted,South,13,Bachelor,6.704043349618071,High,No,Medium
+19962.627389397538,28,Female,26.0,No,Wholesale,Not Promoted,West,4,Master,5.093185802613231,Moderate,No,Low
+31302.093881497523,35,Female,,No,Wholesale,Not Promoted,West,10,Bachelor,9.23826674130299,Moderate,No,Medium
+23711.55534582165,44,Male,43.0,No,Retail,Not Promoted,North,11,High School,4.320193732269138,Low,No,Medium
+19413.538581773537,36,Female,92.0,Yes,Online,Not Promoted,North,3,Master,6.508934124162529,Moderate,No,High
+22258.822299469975,42,Male,49.0,Yes,Online,Promoted,North,11,Bachelor,7.280891518841092,Moderate,Yes,High
+19109.50322812957,24,Female,68.0,Yes,Retail,Not Promoted,North,3,Bachelor,5.756094691259071,Moderate,Yes,Medium
+25841.733814508923,44,Male,49.0,Yes,Retail,Promoted,East,14,Bachelor,10.0,Moderate,Yes,High
+28197.892876251808,51,Male,45.0,Yes,Online,Not Promoted,West,16,Bachelor,4.994739512532297,Low,No,High
+23894.325661944982,26,Male,85.0,Yes,Wholesale,Not Promoted,West,5,High School,8.895381439153994,High,Yes,Medium
+19714.47378899776,30,Female,0.0,No,Wholesale,Not Promoted,South,4,High School,4.260808940712661,Moderate,No,Low
+18040.564047628362,43,Male,53.0,No,Online,Not Promoted,South,8,Master,7.4364986924605425,Moderate,Yes,Low
+19407.204960721647,41,Female,29.0,Yes,Wholesale,Not Promoted,North,6,Master,2.822246063469318,High,No,Medium
+23830.592577966916,53,Female,38.0,Yes,Wholesale,Promoted,North,18,Master,4.65743878325146,Moderate,Yes,High
+10000.0,31,Male,43.0,No,Retail,Not Promoted,East,4,High School,1.0,Moderate,Yes,Low
+14722.100747581644,56,Male,9.0,No,Retail,Not Promoted,West,22,Bachelor,1.0094642851562208,Moderate,Yes,Low
+,32,Female,1.0,Yes,Retail,Promoted,West,8,Bachelor,10.0,Moderate,Yes,High
+18861.651452876988,25,Male,32.0,Yes,Retail,Not Promoted,East,0,Master,7.822356496961785,High,Yes,Low
+26531.118942070403,33,Female,33.0,Yes,Retail,Promoted,North,10,Bachelor,5.054029159661194,High,Yes,Medium
+18739.523070397205,51,Male,48.0,No,Retail,Not Promoted,South,19,Bachelor,1.0,High,No,Low
+14177.91550675323,36,Female,97.0,No,Wholesale,Not Promoted,North,8,Bachelor,1.7949023588089128,Moderate,Yes,Medium
+25303.591939323476,59,Male,41.0,No,Retail,Not Promoted,East,23,Master,,High,Yes,Low
+13363.270301334916,27,Female,84.0,No,Online,Promoted,West,2,High School,1.0,Low,Yes,Low
+24709.839787870205,30,Male,67.0,Yes,Wholesale,Not Promoted,East,4,Bachelor,8.659707919275618,Moderate,Yes,High
+22578.46436418579,53,Female,,No,Retail,Not Promoted,East,22,High School,,Low,Yes,High
+29951.45995058647,56,Female,62.0,No,Online,Not Promoted,East,23,Master,8.221437011708094,High,Yes,Medium
+10224.489535623465,44,Male,88.0,No,Wholesale,Not Promoted,North,11,Bachelor,1.0,High,Yes,Low
+18485.120824308862,45,Female,13.0,No,Wholesale,Promoted,West,12,Bachelor,7.0442332082745684,High,No,Medium
+21148.841880833632,45,Male,100.0,No,Retail,Not Promoted,East,18,Bachelor,1.0446893538356061,Moderate,Yes,Low
+25296.961465395543,45,Female,8.0,Yes,Retail,Not Promoted,South,14,Master,6.44514450468048,Moderate,Yes,High
+23969.375519511737,59,Male,96.0,No,Wholesale,Not Promoted,North,19,Bachelor,7.32899654113033,Moderate,No,Medium
+17626.64637579339,31,Male,76.0,No,Wholesale,Not Promoted,North,6,Master,5.5139308078797225,Moderate,Yes,Low
+14447.29713550106,46,Male,90.0,Yes,Wholesale,Not Promoted,East,15,High School,1.4841476204310542,Low,Yes,Low
+10991.470050788095,36,Female,56.0,No,Online,Not Promoted,West,6,Bachelor,6.821675377385095,Low,Yes,Low
+29321.25046464589,58,Male,93.0,Yes,Retail,Not Promoted,East,23,Bachelor,8.114640586541915,High,No,Medium
+12489.02166869923,50,Female,81.0,No,Wholesale,Not Promoted,South,18,High School,7.3230741704660485,Low,Yes,Low
+22445.140388135558,24,Female,54.0,No,Retail,Not Promoted,South,3,High School,7.898182497350324,Moderate,Yes,Medium
+,50,Female,76.0,No,Retail,Not Promoted,North,17,Bachelor,6.664305509272225,High,No,Low
+,59,Male,2.0,No,Wholesale,Promoted,South,23,Bachelor,1.3780444365036697,Moderate,Yes,Low
+32072.81932232253,32,Female,41.0,Yes,Wholesale,Not Promoted,East,6,Bachelor,9.303029217830574,Moderate,No,High
+18900.697675057265,22,Male,87.0,No,Online,Not Promoted,North,0,Bachelor,3.103041465536047,Moderate,Yes,Medium
+15388.456939025957,49,Male,,No,Retail,Not Promoted,West,16,Bachelor,3.9081954085075647,Low,Yes,Low
+32685.28116399754,36,Female,15.0,Yes,Online,Promoted,South,11,Bachelor,5.944902685611504,High,Yes,High
+19783.95907174495,47,Male,37.0,Yes,Wholesale,Not Promoted,East,17,High School,5.687812134529526,Low,Yes,Medium
+30738.260779261538,34,Male,100.0,Yes,Online,Not Promoted,West,7,High School,,Low,Yes,Medium
+23962.5641985816,51,Male,26.0,No,Retail,Not Promoted,West,18,Master,5.233293863502091,High,Yes,Low
+32990.889762381965,59,Female,59.0,Yes,Wholesale,Promoted,South,25,Bachelor,6.830682966507416,Low,Yes,High
+29294.6460046117,58,Female,75.0,Yes,Wholesale,Not Promoted,East,19,High School,8.982954905819474,Moderate,Yes,High
+33577.148706798085,31,Female,12.0,Yes,Retail,Promoted,South,5,Bachelor,7.854179249719941,High,Yes,High
+,42,Male,94.0,Yes,Retail,Not Promoted,East,17,Master,9.534276414585033,Low,Yes,Medium
+29520.456863662894,52,Male,69.0,No,Online,Not Promoted,West,20,Bachelor,7.805506871928272,Low,Yes,Medium
+11046.897663604615,24,Male,32.0,Yes,Retail,Not Promoted,North,1,High School,4.696667755441235,Moderate,Yes,Medium
+21728.1389948027,34,Female,73.0,No,Online,Not Promoted,West,5,Bachelor,6.800796705301668,Low,Yes,Medium
+23815.57963812489,55,Male,92.0,Yes,Retail,Not Promoted,East,17,Bachelor,1.0,Moderate,Yes,Low
+32206.50599383624,24,Male,87.0,No,Online,Not Promoted,West,0,Bachelor,2.227289835689938,Low,No,Medium
+17090.77025874714,26,Male,,No,Online,Not Promoted,North,8,Bachelor,4.6163231922320715,High,Yes,Medium
+23574.50677451783,48,Male,15.0,Yes,Wholesale,Not Promoted,East,14,Master,9.839128930754505,High,No,High
+13051.717249553383,35,Female,65.0,No,Wholesale,Not Promoted,East,8,Bachelor,3.17146050860347,Low,Yes,Medium
+18920.47789670202,57,Female,58.0,Yes,Wholesale,Not Promoted,North,21,Bachelor,6.1876394988034775,High,Yes,Low
+18143.070389762142,45,Female,41.0,Yes,Online,Not Promoted,West,10,Bachelor,2.9118623406202087,Moderate,Yes,Medium
+16979.888803728267,45,Female,16.0,Yes,Retail,Not Promoted,North,12,Bachelor,6.84859190552508,Moderate,Yes,Low
+21713.951930641007,46,Male,41.0,Yes,Retail,Promoted,West,14,Bachelor,9.26402838635056,Low,Yes,Medium
+30304.775841567138,46,Female,3.0,Yes,Wholesale,Promoted,North,7,Master,5.899008559488004,Moderate,Yes,High
+26237.65552938487,25,Female,79.0,Yes,Online,Promoted,East,0,Master,8.394309081767997,High,Yes,High
+21268.311529268638,29,Male,63.0,No,Retail,Not Promoted,West,2,Master,1.0,High,No,Low
+23068.641154388766,47,Female,6.0,Yes,Retail,Not Promoted,West,11,Master,6.828585999091196,Moderate,Yes,High
+21029.49088546081,37,Male,56.0,Yes,Retail,Promoted,North,6,Bachelor,2.9215605439876846,High,No,Medium
+25444.014730485298,27,Female,37.0,Yes,Retail,Not Promoted,South,0,Master,3.0716389520401717,Low,Yes,High
+18159.2045558287,38,Male,18.0,No,Online,Not Promoted,North,9,Master,2.1712833305025763,High,Yes,Medium
+32422.28262959273,22,Female,,Yes,Wholesale,Not Promoted,East,0,High School,8.510423502363576,Moderate,Yes,High
+29052.831112484964,47,Male,79.0,Yes,Retail,Promoted,South,12,High School,9.329201212363213,High,Yes,High
+,59,Female,68.0,No,Wholesale,Not Promoted,West,25,Bachelor,1.6440094472629072,Low,No,Medium
+28130.613425385258,58,Male,36.0,Yes,Online,Not Promoted,East,24,Master,4.86271062009409,Moderate,No,Medium
+21672.071780493727,35,Female,39.0,No,Wholesale,Not Promoted,North,8,Bachelor,1.7689530079429612,Moderate,No,Low
+25315.676466447843,57,Male,,Yes,Online,Not Promoted,North,25,Bachelor,4.383576993322062,Moderate,Yes,Medium
+14628.987660099625,38,Female,,Yes,Wholesale,Not Promoted,North,10,Bachelor,1.6539613013116612,Moderate,No,Medium
+29241.879847026616,37,Female,98.0,No,Online,Not Promoted,South,8,Bachelor,9.09417716128467,High,Yes,Medium
+27355.103166835896,43,Male,,Yes,Wholesale,Promoted,North,9,Master,8.323399158494684,Low,No,High
+18359.256431115766,46,Male,43.0,Yes,Online,Not Promoted,East,17,High School,4.9860261858468204,Moderate,Yes,Low
+28357.36882365359,40,Female,9.0,No,Online,Not Promoted,East,19,High School,6.445257558495501,Moderate,No,Medium
+18016.033818537064,28,Female,77.0,No,Wholesale,Not Promoted,East,4,Bachelor,2.717237349089615,High,Yes,Low
+26310.88786319764,53,Male,13.0,Yes,Online,Promoted,South,18,Bachelor,9.5371224940201,Moderate,Yes,High
+19848.621147897495,48,Male,16.0,No,Online,Not Promoted,East,20,Bachelor,1.0,Moderate,No,Low
+23677.633555333745,26,Female,83.0,Yes,Retail,Not Promoted,East,2,Bachelor,4.42316087189727,High,Yes,Medium
+16675.09879984057,30,Female,82.0,No,Retail,Not Promoted,South,0,Bachelor,3.1966537327072775,Moderate,No,Low
+22092.2912379522,53,Male,75.0,No,Online,Not Promoted,East,18,Bachelor,4.314812347031735,High,Yes,Low
+17175.06496193038,43,Female,7.0,Yes,Wholesale,Not Promoted,East,15,High School,3.160813801118519,Moderate,Yes,High
+30567.82616108317,28,Female,84.0,Yes,Wholesale,Not Promoted,West,0,High School,7.726836425478657,Moderate,No,High
+15950.836753440191,39,Male,42.0,No,Retail,Not Promoted,North,8,Bachelor,7.840895244777926,Low,No,Low
+19591.362564246676,22,Male,67.0,No,Online,Not Promoted,North,0,Bachelor,10.0,High,Yes,High
+32393.293641219432,44,Male,70.0,Yes,Online,Not Promoted,South,15,Bachelor,3.956595834559704,Low,No,Low
+29283.02984029174,56,Male,57.0,No,Wholesale,Not Promoted,North,22,Bachelor,2.355277242179115,High,No,Low
+26190.05061560289,34,Female,70.0,Yes,Retail,Not Promoted,South,6,Master,10.0,Moderate,No,High
+19928.40350608288,24,Male,52.0,Yes,Retail,Not Promoted,West,2,Bachelor,3.216905793552579,High,Yes,Low
+18645.133577743287,50,Male,35.0,Yes,Online,Promoted,West,18,Bachelor,8.152527008484046,High,No,Medium
+34534.669185369654,31,Male,40.0,Yes,Online,Not Promoted,East,4,High School,4.093378215424952,Low,Yes,High
+32104.949276404288,32,Male,61.0,Yes,Wholesale,Not Promoted,East,11,Bachelor,7.47606719923485,High,No,Medium
+22872.66045838618,34,Male,4.0,No,Retail,Not Promoted,East,8,Bachelor,3.595704381726895,Moderate,Yes,Medium
+24803.584508269323,36,Female,,No,Wholesale,Not Promoted,East,13,High School,6.103942225547613,Moderate,Yes,High
+13824.674651348912,40,Female,87.0,No,Online,Not Promoted,East,12,Master,,Low,No,Low
+22266.280519849894,48,Male,40.0,No,Retail,Not Promoted,North,11,High School,6.759951687986817,Moderate,Yes,Low
+21950.68902710973,55,Female,83.0,Yes,Wholesale,Not Promoted,North,16,High School,,High,No,Low
+35000.0,43,Male,29.0,Yes,Online,Promoted,West,15,High School,6.429824300154929,Moderate,Yes,High
+22293.201465779806,41,Female,74.0,Yes,Online,Promoted,North,9,Bachelor,3.9778387308971546,High,Yes,High
+23472.95502730949,48,Male,4.0,Yes,Retail,Not Promoted,North,13,Master,3.6976795793784487,High,Yes,Medium
+18028.374435667,52,Male,43.0,No,Online,Not Promoted,West,20,Bachelor,3.4463446673986837,High,Yes,Low
+21073.79575937917,32,Female,98.0,Yes,Retail,Not Promoted,East,3,High School,7.766658520489029,High,No,High
+35000.0,39,Male,97.0,No,Retail,Not Promoted,East,16,Bachelor,10.0,Moderate,No,High
+25407.711178372334,32,Male,58.0,No,Online,Not Promoted,North,0,Master,7.949226326259213,Moderate,No,Low
+28388.12471862473,39,Male,64.0,No,Online,Not Promoted,West,12,Bachelor,3.166785937220125,Moderate,Yes,High
+17410.549450494553,32,Male,20.0,Yes,Retail,Promoted,North,2,Bachelor,,Moderate,Yes,High
+26799.241449152578,37,Female,27.0,No,Retail,Not Promoted,West,12,Master,4.177263448836871,High,Yes,Low
+15531.111199654692,53,Male,96.0,Yes,Wholesale,Not Promoted,North,19,Bachelor,4.181221336404302,High,Yes,High
+20255.43370890358,50,Male,50.0,Yes,Online,Not Promoted,West,15,Bachelor,,Low,No,Low
+20072.91036559675,23,Female,32.0,No,Online,Not Promoted,East,0,Bachelor,1.0607943936337265,Moderate,Yes,Medium
+33145.746565698064,50,Male,90.0,No,Retail,Not Promoted,East,18,Bachelor,4.675001887399914,High,Yes,High
+19813.67917920148,53,Female,52.0,No,Online,Promoted,East,20,Bachelor,2.090842903837902,High,Yes,Medium
+23058.403137915593,49,Male,87.0,No,Wholesale,Not Promoted,North,17,Bachelor,1.4632601188995484,High,Yes,Low
+20794.580672785694,56,Male,45.0,Yes,Retail,Not Promoted,West,18,High School,9.99007190853515,Low,Yes,Medium
+26675.84966657048,38,Male,41.0,Yes,Retail,Promoted,West,7,Bachelor,10.0,Moderate,Yes,High
+27825.763026338263,41,Female,25.0,Yes,Online,Not Promoted,South,12,Bachelor,6.689935041863004,Moderate,Yes,High
+14087.7064010631,32,Female,50.0,No,Wholesale,Not Promoted,West,7,Master,2.312944930881672,Moderate,Yes,Medium
+18916.366412583408,40,Male,79.0,Yes,Wholesale,Not Promoted,South,10,Bachelor,4.8629614443951095,Moderate,Yes,Medium
+30872.713161213735,51,Female,33.0,No,Wholesale,Promoted,South,15,Master,10.0,Moderate,Yes,High
+27672.831588711495,41,Female,12.0,Yes,Wholesale,Not Promoted,West,12,Bachelor,6.4270192887603095,Moderate,Yes,Medium
+17652.38018719841,33,Female,51.0,Yes,Online,Not Promoted,East,5,Bachelor,,Moderate,No,High
+14781.122069399837,48,Female,66.0,No,Wholesale,Not Promoted,North,16,High School,1.0,Low,Yes,Low
+18991.305263609538,47,Female,85.0,Yes,Retail,Not Promoted,North,16,Bachelor,3.240439925704027,Low,Yes,High
+27384.677204678883,53,Female,88.0,No,Wholesale,Not Promoted,South,21,Bachelor,,High,Yes,Low
+26463.16633047403,27,Female,12.0,Yes,Retail,Not Promoted,South,5,Master,7.017007101686898,Low,Yes,High
+21658.81456712168,60,Male,85.0,Yes,Online,Not Promoted,West,23,Bachelor,9.247392022172303,Moderate,Yes,Medium
+16840.59537830032,24,Female,84.0,No,Retail,Not Promoted,South,1,Bachelor,2.2889706115450945,High,Yes,Low
+32777.59796670409,58,Female,22.0,Yes,Online,Not Promoted,North,21,Bachelor,3.0394423151011574,High,No,Medium
+19143.983312721826,43,Female,53.0,No,Retail,Not Promoted,West,16,Bachelor,1.2922180932651646,Moderate,Yes,Low
+,25,Male,9.0,No,Wholesale,Not Promoted,North,0,High School,1.0,Low,No,Low
+28499.109779552567,26,Female,3.0,Yes,Online,Promoted,East,3,Bachelor,5.074473378572988,Low,Yes,Medium
+21019.65191732484,23,Male,60.0,Yes,Wholesale,Not Promoted,West,6,Bachelor,3.0823002110270705,Moderate,Yes,Medium

@@ -1,0 +1,501 @@
+Work_Intensity,Degree_Level,Promotion_Flag,Leads_Closed,Goal_Achieved,Age_Years,Monthly_Revenue,Employee_Gender,Work_Experience,Satisfaction_Score,Territory,Completed_Training,Division,Performance_Rating
+Moderate,Master,Promoted,50.0,Yes,36,18726.134671556792,Male,9,2.2550925921649907,East,No,Online,Medium
+Moderate,Bachelor,Not Promoted,81.0,No,31,19626.06692936375,Female,4,5.75181343821264,South,Yes,Retail,High
+High,High School,Promoted,67.0,No,28,23710.500397824286,Female,1,9.465395899283333,South,No,Retail,High
+High,Bachelor,Not Promoted,2.0,No,28,23401.616347283616,Male,8,3.3870515023103813,South,No,Online,Low
+High,Bachelor,Promoted,66.0,No,36,23588.054302024637,Male,11,6.018897065858377,North,Yes,Wholesale,High
+Moderate,High School,Not Promoted,100.0,No,24,22738.561828038313,Male,2,3.5604560720199023,South,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,74.0,Yes,52,21907.174494184394,Female,19,1.027332414890323,West,Yes,Online,Medium
+High,Bachelor,Not Promoted,1.0,No,50,19516.907227711537,Female,18,7.452516090315169,North,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,,Yes,27,25189.978619840957,Male,3,7.591876863536946,South,Yes,Retail,High
+Moderate,Master,Not Promoted,9.0,No,49,15875.541639255196,Male,12,6.01302357345903,North,Yes,Retail,Low
+High,Bachelor,Not Promoted,99.0,No,50,15808.276596760326,Female,9,5.630101784363372,North,No,Wholesale,Low
+Low,Bachelor,Not Promoted,35.0,No,59,23191.977591037055,Female,25,5.845729700554908,East,Yes,Retail,Low
+Low,High School,Promoted,44.0,No,30,15649.402192020585,Male,8,1.2678266752990854,North,Yes,Retail,Medium
+High,Bachelor,Not Promoted,56.0,No,43,21523.539562910948,Female,10,,South,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,32.0,Yes,48,21783.88847986005,Male,11,1.7253119469327216,North,No,Online,Medium
+Moderate,Bachelor,Not Promoted,25.0,No,22,20767.925962072048,Male,1,1.0,North,No,Retail,Low
+Low,Master,Not Promoted,56.0,No,32,18921.02525870481,Female,7,1.5102315039964416,West,Yes,Online,Low
+Low,High School,Promoted,69.0,No,28,29637.115719540943,Female,4,9.99343392767672,West,No,Retail,High
+Low,Master,Promoted,,No,27,22491.263884573982,Male,4,5.596961506383979,North,Yes,Wholesale,High
+Moderate,Bachelor,Promoted,58.0,Yes,36,34893.478025450815,Male,0,10.0,East,Yes,Wholesale,High
+Low,High School,Promoted,69.0,Yes,53,33462.352430144696,Male,17,10.0,South,No,Wholesale,High
+Low,Master,Promoted,3.0,Yes,32,20673.787830704587,Male,3,10.0,South,No,Wholesale,High
+High,High School,Not Promoted,65.0,No,33,17604.164932718504,Male,4,3.7098125035008973,North,No,Retail,Medium
+Low,Bachelor,Not Promoted,60.0,Yes,59,29147.222923713685,Female,23,7.326400845546453,North,No,Retail,High
+Moderate,High School,Promoted,92.0,Yes,31,29157.982979131302,Female,5,3.8324012827928655,East,No,Wholesale,High
+Low,High School,Not Promoted,20.0,Yes,32,17362.48863874914,Female,5,1.0,South,Yes,Wholesale,Low
+Low,Master,Not Promoted,65.0,Yes,24,26399.183876353363,Female,5,7.865493994672299,South,No,Online,Low
+High,Bachelor,Not Promoted,23.0,No,53,21773.51332994529,Male,22,1.0,North,Yes,Wholesale,Low
+Moderate,Bachelor,Not Promoted,54.0,Yes,59,27336.116879224974,Male,25,3.1181798913188237,North,Yes,Wholesale,Low
+High,Master,Not Promoted,88.0,No,44,15617.635651505789,Male,13,6.440322221170916,South,Yes,Wholesale,Low
+Moderate,Master,Not Promoted,26.0,Yes,57,35000.0,Male,16,7.707410138565988,North,Yes,Wholesale,High
+High,Master,Promoted,25.0,Yes,40,23322.352293234693,Male,12,8.10886212405254,South,Yes,Online,High
+High,Master,Not Promoted,79.0,Yes,30,,Male,3,2.4189858156335324,South,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,5.0,No,41,24453.220063372035,Female,18,7.360617394131346,South,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,18.0,No,57,22139.33587968224,Male,24,1.1245881958523953,South,Yes,Wholesale,Low
+Low,Master,Not Promoted,63.0,Yes,37,14831.77282110784,Female,12,9.333248706105955,South,Yes,Retail,High
+Moderate,Bachelor,Not Promoted,47.0,No,30,13459.183772844419,Female,5,4.849052610395076,South,Yes,Wholesale,Low
+Moderate,Bachelor,Not Promoted,75.0,Yes,25,31221.497448309878,Female,4,4.816308172138809,West,No,Retail,High
+Moderate,Bachelor,Not Promoted,46.0,No,41,22517.36662750163,Female,14,1.7035015749956894,North,Yes,Online,Medium
+Moderate,Master,Not Promoted,45.0,No,26,14105.940479706238,Male,2,4.466010123287069,North,Yes,Wholesale,Low
+Moderate,Bachelor,Not Promoted,83.0,Yes,24,11010.434569367806,Female,0,1.655595062270442,East,No,Wholesale,Medium
+Moderate,High School,Not Promoted,58.0,No,31,10056.345735685944,Male,2,5.699672793649847,South,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,46.0,No,42,14415.126707833835,Male,13,7.763816050309481,North,No,Retail,Low
+Moderate,Bachelor,Not Promoted,65.0,No,34,,Female,5,9.247546402741946,East,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,12.0,No,38,23685.565132269367,Female,8,10.0,East,Yes,Wholesale,High
+Moderate,High School,Promoted,7.0,Yes,34,21119.686579314548,Female,7,5.7729672641258025,East,No,Wholesale,Medium
+Low,Bachelor,Promoted,99.0,Yes,38,17334.548092900717,Female,6,10.0,West,No,Wholesale,High
+High,Bachelor,Not Promoted,69.0,No,43,20259.8665235359,Male,15,4.232412013651698,West,No,Online,Medium
+Moderate,Master,Not Promoted,19.0,No,40,18974.8477531011,Female,11,6.174656988528242,South,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,4.0,No,53,,Female,18,3.2973552441995233,East,Yes,Online,Low
+High,High School,Not Promoted,72.0,Yes,28,20757.14225118896,Male,7,1.1844460841502857,East,No,Wholesale,Medium
+Low,Bachelor,Not Promoted,78.0,Yes,50,25001.77987796794,Male,17,5.907135592795469,North,No,Online,Low
+Moderate,Master,Promoted,24.0,Yes,57,26150.162138469437,Female,22,8.768702031322235,South,Yes,Wholesale,High
+High,Bachelor,Not Promoted,66.0,No,44,28400.573073782114,Male,11,2.6704124543485355,East,No,Retail,Medium
+Moderate,Bachelor,Not Promoted,19.0,Yes,51,19753.984969034733,Male,21,3.299615872115213,West,No,Retail,Medium
+High,Master,Not Promoted,54.0,No,25,14652.678240596018,Female,0,7.2730351341045125,South,No,Retail,Low
+Moderate,Bachelor,Promoted,23.0,No,38,25745.778645035127,Female,13,10.0,North,Yes,Wholesale,High
+Moderate,Master,Not Promoted,52.0,Yes,50,,Male,16,9.142062384600568,South,Yes,Online,Medium
+High,Master,Not Promoted,14.0,No,43,22269.94004562431,Male,11,6.898137465478249,South,Yes,Retail,Medium
+Moderate,Master,Not Promoted,34.0,Yes,24,17198.504247726592,Female,0,7.651908724131651,West,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,13.0,Yes,58,32689.726347649157,Female,17,10.0,North,No,Wholesale,High
+Low,High School,Not Promoted,98.0,No,29,15524.105340151698,Male,2,7.548919922107926,North,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,3.0,Yes,60,25358.133978713176,Male,23,5.077376215011221,East,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,5.0,No,60,16438.169258174865,Male,22,6.921923966997701,East,No,Wholesale,High
+Moderate,Bachelor,Promoted,76.0,Yes,47,29583.573439000957,Male,12,,East,Yes,Retail,Medium
+Moderate,High School,Not Promoted,48.0,No,44,10223.885739232961,Male,11,4.1192994681023105,South,Yes,Wholesale,Low
+Moderate,Master,Promoted,9.0,Yes,39,21399.4401739838,Female,12,3.00550616277702,South,Yes,Online,Medium
+Low,Bachelor,Not Promoted,38.0,Yes,50,21085.265429699943,Male,22,3.2336342291732665,North,Yes,Retail,Low
+Low,Bachelor,Not Promoted,1.0,Yes,38,20108.890795361112,Male,6,2.2485339494077667,East,Yes,Retail,Low
+Moderate,Bachelor,Not Promoted,87.0,Yes,57,,Male,25,9.895108896956677,West,Yes,Retail,High
+Moderate,Bachelor,Promoted,1.0,Yes,40,32594.091349157243,Male,6,7.987560227241847,South,Yes,Wholesale,High
+Low,Master,Promoted,86.0,No,37,25602.32273525525,Male,14,4.903161749739106,West,No,Wholesale,Medium
+High,Bachelor,Not Promoted,51.0,No,48,22724.633398037084,Female,10,1.0,East,Yes,Wholesale,Low
+Low,Master,Not Promoted,1.0,Yes,25,12804.782792939232,Male,0,7.7188746471097875,North,No,Online,Low
+Moderate,High School,Not Promoted,,Yes,36,28736.509865661275,Male,15,7.595257874726514,South,Yes,Retail,High
+Low,Master,Promoted,45.0,No,34,19067.66923295782,Female,9,7.866613833980463,North,Yes,Retail,High
+Moderate,High School,Not Promoted,39.0,No,53,15746.91806859299,Female,20,1.8924306239529205,South,Yes,Wholesale,Low
+Moderate,High School,Not Promoted,2.0,Yes,57,15945.74125074748,Female,25,7.350383618923226,North,Yes,Wholesale,Low
+High,Master,Not Promoted,30.0,No,26,,Male,0,3.7905590101362923,West,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,44.0,No,22,25819.410544117025,Male,2,6.453174807079359,East,Yes,Retail,Low
+Moderate,Bachelor,Not Promoted,51.0,No,29,15833.779038890258,Male,6,3.109723566782799,East,Yes,Online,Low
+High,Bachelor,Not Promoted,50.0,No,23,15602.315059353703,Female,0,4.404716918167793,South,No,Retail,Low
+Moderate,High School,Not Promoted,,No,44,18345.235854530652,Male,15,8.556569167825387,West,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,42.0,Yes,50,21457.975591006387,Male,18,2.011712196717576,North,Yes,Retail,Medium
+Low,High School,Not Promoted,30.0,No,37,22164.540844787152,Female,8,1.1434246964192507,West,Yes,Wholesale,Medium
+Moderate,High School,Not Promoted,84.0,Yes,51,18894.931818057015,Male,17,3.9895372858781966,West,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,73.0,No,41,16276.407035189695,Male,14,4.091174895568555,North,Yes,Retail,Low
+Moderate,Bachelor,Not Promoted,80.0,Yes,44,24693.241753275408,Female,17,9.332634553752314,South,Yes,Online,Medium
+High,High School,Not Promoted,34.0,Yes,52,20463.485086846646,Male,13,2.028514065215237,South,No,Online,Low
+Moderate,Master,Not Promoted,57.0,No,27,11390.066199651508,Female,0,2.012265605558426,North,No,Retail,Low
+Low,High School,Not Promoted,43.0,No,54,19187.529066329815,Female,16,6.497800566748261,North,No,Wholesale,Low
+Moderate,Master,Not Promoted,6.0,No,26,20910.57916310246,Female,1,3.1869504554466843,East,Yes,Online,Low
+Low,High School,Not Promoted,58.0,No,38,25313.4390801828,Female,5,3.718006318809297,South,No,Wholesale,Medium
+Low,Bachelor,Promoted,56.0,Yes,45,34583.11010736646,Male,15,5.242876586398688,West,Yes,Online,High
+Low,High School,Promoted,95.0,No,32,24807.342857356518,Female,2,10.0,East,Yes,Wholesale,High
+Moderate,Bachelor,Not Promoted,37.0,Yes,48,34351.250159768744,Male,17,10.0,West,Yes,Retail,High
+High,High School,Not Promoted,77.0,No,51,22304.155342444174,Female,17,4.66641063985379,North,No,Retail,Low
+Moderate,High School,Not Promoted,76.0,No,49,13572.000692290567,Male,18,2.5192973096861726,East,No,Online,Low
+Moderate,Bachelor,Not Promoted,57.0,No,22,19037.818946036252,Male,0,1.0,North,No,Retail,Low
+Moderate,Master,Promoted,70.0,Yes,33,25974.720441157628,Female,7,9.42142131774034,East,Yes,Retail,High
+Moderate,High School,Not Promoted,59.0,No,45,23125.914107713914,Female,17,,South,Yes,Retail,High
+High,Bachelor,Not Promoted,53.0,No,37,21193.571543671413,Male,15,1.917488381031757,North,Yes,Online,Low
+Moderate,Master,Not Promoted,42.0,Yes,33,21183.462536720497,Female,7,5.868444558544088,South,No,Online,Medium
+Low,Master,Not Promoted,16.0,Yes,58,21864.502790169892,Male,22,7.377369142084273,South,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,96.0,Yes,51,26132.951884066024,Female,17,5.34693685330679,West,No,Online,Medium
+High,Master,Not Promoted,69.0,No,38,22696.34952348266,Female,10,2.6805362227988754,North,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,22.0,No,59,27349.64654591889,Male,20,4.075496014316576,South,Yes,Retail,Medium
+Moderate,Bachelor,Promoted,4.0,Yes,58,26341.55024241319,Male,23,4.668640479931872,East,Yes,Online,High
+Moderate,Master,Not Promoted,42.0,Yes,56,19643.916070658805,Male,11,2.7807780530836794,South,Yes,Online,Medium
+High,High School,Not Promoted,43.0,Yes,22,21540.799650831697,Female,0,3.844968053794504,East,No,Wholesale,High
+High,High School,Not Promoted,41.0,No,41,16714.953395631925,Male,12,3.4798513429996927,North,Yes,Wholesale,Low
+Moderate,Master,Not Promoted,82.0,Yes,32,18905.531782786442,Female,7,2.4538438937560345,South,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,61.0,Yes,25,19720.849982638254,Female,0,5.146584133795148,South,Yes,Online,High
+Moderate,Bachelor,Not Promoted,6.0,No,36,14751.468638554015,Female,12,1.1483284933038727,East,No,Retail,Low
+High,High School,Not Promoted,89.0,Yes,23,20628.824856481562,Male,1,9.774976523482081,West,Yes,Online,High
+High,High School,Not Promoted,84.0,Yes,32,23487.8301402479,Male,9,3.883718952705806,South,Yes,Online,High
+Moderate,Master,Promoted,,Yes,51,29124.216888472118,Male,15,4.072659974351458,North,No,Online,High
+Moderate,Bachelor,Promoted,83.0,No,25,19278.26277222144,Male,0,4.637291228544838,West,Yes,Online,Low
+Low,Bachelor,Promoted,73.0,Yes,24,29170.88085041758,Male,3,,East,Yes,Online,High
+High,Bachelor,Not Promoted,36.0,No,32,24492.75229229684,Female,2,4.254384831576592,West,Yes,Online,Medium
+High,Master,Not Promoted,64.0,Yes,22,29852.718402820083,Female,1,10.0,West,Yes,Online,High
+High,High School,Not Promoted,27.0,Yes,35,21548.64832443439,Female,9,6.999850505425416,West,Yes,Wholesale,Medium
+High,High School,Promoted,93.0,Yes,55,33670.164556659896,Female,17,4.47448443999376,North,No,Retail,High
+Low,Bachelor,Promoted,5.0,Yes,38,18383.571510563303,Female,8,2.5229080514240803,South,Yes,Retail,Medium
+Moderate,Master,Not Promoted,52.0,Yes,38,19630.152651096323,Male,11,10.0,North,No,Retail,High
+Moderate,Bachelor,Not Promoted,97.0,No,54,15895.79595384698,Female,17,1.0,East,No,Wholesale,Low
+Moderate,Bachelor,Not Promoted,11.0,No,47,29563.337157110844,Male,17,6.115902135049868,North,No,Online,Low
+High,Bachelor,Promoted,92.0,Yes,49,19582.773262368122,Female,15,3.266315549808981,North,Yes,Retail,Medium
+Moderate,Master,Promoted,34.0,Yes,41,10000.0,Male,6,6.931694706310771,South,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,84.0,Yes,54,11026.555655166403,Female,17,5.952994297747652,South,No,Retail,Medium
+High,Bachelor,Promoted,97.0,Yes,29,22808.477817688352,Male,9,9.08693997863123,West,Yes,Online,High
+Moderate,High School,Not Promoted,18.0,No,34,16608.83289368783,Female,5,6.319463506644134,East,No,Online,Low
+High,Bachelor,Promoted,65.0,Yes,45,27081.191896545977,Male,14,6.169178467588543,South,Yes,Online,High
+Moderate,Bachelor,Not Promoted,20.0,No,37,18257.494823122506,Female,6,1.4858363737982185,West,Yes,Wholesale,Low
+High,Bachelor,Not Promoted,34.0,Yes,50,31986.32189554364,Male,20,7.685233850611816,West,No,Retail,Medium
+Low,Bachelor,Promoted,93.0,Yes,57,35000.0,Female,16,9.364475785257937,East,Yes,Wholesale,High
+Moderate,Bachelor,Not Promoted,,Yes,51,21057.909620981787,Male,17,3.342017349270803,South,Yes,Wholesale,High
+Low,Bachelor,Not Promoted,97.0,No,46,20610.497197925746,Female,19,9.688703522149,East,No,Online,Medium
+Moderate,Bachelor,Not Promoted,59.0,Yes,42,22038.181057804213,Female,10,10.0,East,No,Wholesale,High
+High,Bachelor,Not Promoted,68.0,No,57,,Female,12,2.411326308738448,North,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,5.0,No,53,14301.531782598053,Male,22,7.898653782524626,East,No,Retail,Low
+Low,High School,Not Promoted,52.0,No,56,16471.05833982074,Female,18,5.596226284720014,West,Yes,Wholesale,Low
+High,Bachelor,Not Promoted,20.0,Yes,22,17171.04601582123,Male,0,4.948201300088349,West,Yes,Wholesale,Medium
+Low,Bachelor,Not Promoted,,No,52,26486.21590793589,Female,12,4.279438360507496,East,Yes,Online,Low
+High,High School,Promoted,45.0,Yes,46,,Male,20,8.440127372500363,North,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,52.0,No,42,15358.541442065296,Female,12,8.33235600286142,South,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,35.0,No,47,15637.727329593612,Female,17,7.111663466734787,West,No,Wholesale,Medium
+High,Bachelor,Not Promoted,43.0,Yes,52,20018.902537836642,Female,15,4.201617380132481,West,No,Retail,Medium
+Low,Bachelor,Promoted,25.0,No,45,26936.920663909877,Male,13,,South,Yes,Online,High
+Low,Bachelor,Not Promoted,44.0,No,58,25467.74391009089,Female,17,5.865941444296808,East,Yes,Retail,Low
+Moderate,Master,Promoted,94.0,Yes,49,27032.957715648532,Female,21,,West,No,Wholesale,High
+High,Bachelor,Not Promoted,25.0,Yes,42,31065.2254121365,Male,8,7.499319119748491,West,Yes,Online,High
+High,Bachelor,Not Promoted,0.0,Yes,40,19433.99833964056,Female,10,4.691903941735696,South,No,Online,Medium
+High,Bachelor,Not Promoted,87.0,Yes,33,,Male,10,7.263300404801641,East,No,Retail,Medium
+Moderate,Bachelor,Promoted,74.0,Yes,53,19109.198694473354,Male,19,2.682931234887738,East,No,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,5.0,Yes,42,13221.282362447568,Female,11,3.8245479394646176,North,Yes,Wholesale,Medium
+Moderate,Bachelor,Promoted,21.0,Yes,53,29279.454830862083,Male,23,4.753525760914139,South,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,79.0,No,56,21977.525727992946,Female,20,4.417408391768919,South,Yes,Retail,Medium
+Low,Bachelor,Not Promoted,100.0,No,36,16157.677586806945,Female,7,3.1306372821333905,North,No,Retail,Low
+Moderate,Bachelor,Not Promoted,18.0,No,24,24337.63473971281,Female,0,1.24801396090613,East,No,Retail,Low
+High,High School,Not Promoted,,Yes,26,,Female,4,1.6754929269680976,North,No,Online,Medium
+High,Bachelor,Not Promoted,100.0,Yes,51,27544.781314490276,Female,10,1.613370194669685,South,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,52.0,Yes,33,23541.994731239032,Female,5,2.348958933449045,West,Yes,Wholesale,Low
+Low,Bachelor,Not Promoted,55.0,No,45,19093.91016598206,Female,18,4.975661920860044,South,No,Wholesale,Low
+Moderate,Master,Not Promoted,14.0,No,56,33353.72029200054,Female,19,1.0,North,Yes,Online,Low
+Low,Bachelor,Not Promoted,88.0,Yes,56,29335.414142504553,Female,24,5.74679371036437,East,No,Online,Medium
+Moderate,Bachelor,Not Promoted,52.0,No,47,16012.690172059332,Male,16,1.592077384604091,West,No,Retail,Medium
+Moderate,High School,Not Promoted,24.0,Yes,32,27081.520825557203,Male,7,8.895948979145803,South,Yes,Online,High
+Moderate,Master,Promoted,,No,30,22305.207827252798,Female,3,1.216080026356141,East,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,66.0,No,54,22368.986223371772,Male,17,1.0,East,No,Wholesale,Low
+Moderate,Bachelor,Not Promoted,72.0,No,27,16003.657183397725,Female,1,3.1151413338822422,East,Yes,Online,Low
+Low,Master,Not Promoted,73.0,Yes,59,21198.495520543634,Male,16,6.749919946284363,West,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,38.0,No,54,26205.013564039353,Male,21,1.71041096081046,East,No,Online,Medium
+Moderate,High School,Promoted,49.0,Yes,49,24933.33129148905,Male,10,2.182113567517273,North,Yes,Wholesale,Medium
+Low,Master,Not Promoted,61.0,Yes,40,20831.52428561632,Male,7,10.0,South,Yes,Online,High
+High,High School,Not Promoted,59.0,No,45,19462.906089316733,Female,14,7.409785768770662,West,Yes,Retail,Medium
+Moderate,Master,Not Promoted,88.0,No,47,20058.010156612447,Female,11,1.0,North,No,Retail,Low
+High,Bachelor,Promoted,84.0,Yes,43,25987.80973075972,Female,13,8.176208978847,North,Yes,Online,High
+High,High School,Promoted,,Yes,26,22104.508842071456,Male,1,8.069585869929327,North,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,62.0,Yes,30,22421.822220508868,Male,4,10.0,South,Yes,Online,High
+Moderate,Bachelor,Not Promoted,,No,31,10123.267040707782,Male,0,6.861541691910952,West,Yes,Retail,Low
+Low,Bachelor,Not Promoted,31.0,No,42,23535.601797269188,Female,12,,South,No,Wholesale,Low
+Moderate,Master,Not Promoted,66.0,No,60,31132.697504902186,Female,24,2.1650364165174656,East,Yes,Retail,Medium
+High,Bachelor,Not Promoted,53.0,No,30,10000.0,Male,2,3.309227790410767,North,No,Retail,Low
+High,Bachelor,Not Promoted,35.0,Yes,26,16477.51439778058,Male,3,10.0,West,No,Online,High
+Moderate,Bachelor,Not Promoted,67.0,Yes,41,16138.370337976014,Female,10,10.0,South,No,Retail,High
+Low,High School,Not Promoted,92.0,Yes,34,20633.725261742038,Female,7,6.516318439387563,West,No,Online,High
+Moderate,Bachelor,Not Promoted,55.0,No,28,17509.833423149317,Male,4,,West,No,Online,Low
+High,High School,Not Promoted,47.0,Yes,39,16858.26262260659,Female,12,8.296953809083739,West,No,Online,High
+High,High School,Not Promoted,9.0,No,54,23767.933694051655,Male,20,3.697121029022001,East,Yes,Online,Low
+Moderate,Master,Not Promoted,87.0,Yes,49,11415.552482999938,Male,17,3.4204874880702985,West,Yes,Wholesale,Medium
+High,Master,Not Promoted,37.0,Yes,41,30795.6048393909,Female,14,7.200254338844172,North,No,Wholesale,Medium
+Low,Bachelor,Not Promoted,86.0,No,40,23455.52362555926,Female,12,5.674606343069319,East,No,Online,Low
+Moderate,Master,Not Promoted,75.0,No,48,22888.453840466107,Male,15,8.807703371272815,East,No,Retail,Medium
+Low,High School,Not Promoted,78.0,Yes,58,24400.174423211694,Male,19,3.958104612200843,South,Yes,Wholesale,High
+Moderate,Bachelor,Not Promoted,30.0,No,34,21548.915823552026,Female,12,3.43410958205196,North,Yes,Wholesale,Low
+Low,Bachelor,Promoted,6.0,Yes,22,19712.52560722439,Female,0,10.0,West,No,Retail,High
+Moderate,Bachelor,Not Promoted,25.0,No,55,20514.743133702108,Female,15,1.70988109483765,West,No,Online,Low
+Moderate,Bachelor,Not Promoted,44.0,No,42,23609.035641012968,Male,20,2.54067580114792,West,No,Online,Low
+Moderate,Master,Promoted,48.0,No,44,,Male,12,3.2570646751049606,North,Yes,Wholesale,High
+Low,Bachelor,Not Promoted,60.0,Yes,48,20228.711698250758,Female,13,9.684781509698793,North,No,Retail,Medium
+Moderate,High School,Not Promoted,78.0,No,54,22150.76188879112,Male,20,3.0243079337684193,South,No,Retail,Low
+Moderate,Bachelor,Not Promoted,67.0,No,35,15111.662567740146,Female,5,7.292833721180935,South,No,Online,Low
+Moderate,High School,Not Promoted,49.0,Yes,60,20683.77897178788,Female,20,5.429928961821761,West,Yes,Wholesale,Medium
+High,Bachelor,Not Promoted,18.0,No,46,25927.888206020703,Male,18,5.838392899590033,East,Yes,Retail,Medium
+Moderate,Master,Promoted,51.0,No,43,26609.935280408397,Female,6,10.0,North,Yes,Online,High
+Low,Master,Not Promoted,88.0,No,35,,Male,9,2.734178057367484,West,Yes,Wholesale,Medium
+Moderate,High School,Not Promoted,41.0,Yes,37,33333.67019571966,Male,10,2.6304291490098466,North,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,86.0,Yes,58,20316.85425686429,Female,22,2.595594020687031,North,No,Retail,Low
+Moderate,Master,Not Promoted,70.0,Yes,32,19872.26463375979,Female,7,10.0,East,Yes,Online,High
+High,Master,Not Promoted,40.0,Yes,23,24762.042563161634,Male,0,7.267512154339701,West,No,Wholesale,High
+High,High School,Promoted,62.0,Yes,36,19108.76520190869,Female,5,8.489030608928578,South,No,Wholesale,High
+Moderate,Bachelor,Promoted,2.0,No,56,15913.948661189024,Male,20,1.4795784843972908,West,Yes,Retail,Low
+Moderate,Master,Not Promoted,21.0,No,53,17885.03244243633,Male,19,1.0,South,Yes,Online,Low
+Low,Master,Not Promoted,32.0,Yes,32,25607.114800980962,Male,6,1.4298662674067648,West,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,76.0,No,54,26129.861631715597,Female,20,7.3144053554512425,South,No,Online,Medium
+Low,Master,Promoted,15.0,Yes,22,21998.194969323016,Male,0,8.12381402983006,South,No,Online,Medium
+High,Bachelor,Not Promoted,57.0,No,56,23736.723325889136,Male,17,6.930751814027428,North,No,Retail,Low
+Moderate,Bachelor,Not Promoted,32.0,Yes,50,23318.756863811803,Male,15,10.0,North,No,Online,High
+High,Master,Not Promoted,29.0,Yes,32,10166.10105076777,Male,12,4.193177701666267,West,Yes,Retail,Low
+Moderate,High School,Not Promoted,57.0,No,47,25782.343028099604,Female,13,,West,Yes,Wholesale,Low
+Low,Master,Not Promoted,73.0,Yes,40,28460.414723342892,Female,9,6.7662458089487085,East,Yes,Retail,High
+Moderate,Bachelor,Not Promoted,48.0,Yes,32,17896.71288592464,Female,2,9.440017716108498,North,No,Online,Medium
+Moderate,Bachelor,Not Promoted,36.0,No,26,15969.181677604403,Female,5,,East,Yes,Wholesale,Low
+Moderate,Bachelor,Not Promoted,82.0,Yes,47,18587.836241401124,Female,10,7.402961328420913,North,Yes,Wholesale,Low
+Moderate,High School,Not Promoted,39.0,No,27,11045.996116348726,Male,7,1.0,East,Yes,Retail,Low
+Moderate,High School,Not Promoted,100.0,No,49,11578.119137620695,Female,17,6.391518058518571,East,Yes,Retail,Low
+High,High School,Not Promoted,63.0,No,26,24996.867361430333,Female,5,,North,Yes,Retail,Low
+Moderate,Master,Not Promoted,85.0,No,56,27267.64173563911,Female,18,3.778172943459735,North,Yes,Retail,Medium
+Moderate,Bachelor,Promoted,55.0,Yes,30,26279.82136073478,Female,4,8.34967596728343,West,No,Online,High
+Moderate,Bachelor,Promoted,85.0,Yes,47,26286.464811618185,Male,12,9.438553626971494,East,Yes,Online,High
+High,Bachelor,Not Promoted,85.0,No,37,21257.610663230582,Female,8,3.814425708753868,South,No,Wholesale,Medium
+Moderate,High School,Not Promoted,86.0,No,26,24554.416783269084,Female,0,2.611962709308516,East,Yes,Online,Medium
+Moderate,High School,Not Promoted,53.0,No,35,16231.346250752762,Female,6,3.2261213589209508,South,Yes,Wholesale,Low
+Moderate,Bachelor,Not Promoted,47.0,Yes,60,31974.11218687132,Male,23,10.0,South,Yes,Wholesale,High
+Moderate,Bachelor,Promoted,84.0,No,38,21917.707670526066,Male,3,5.442212518263872,South,Yes,Wholesale,High
+Moderate,High School,Not Promoted,51.0,Yes,26,20258.778389724874,Female,0,6.740407511808262,South,Yes,Online,Medium
+Low,Master,Not Promoted,28.0,No,32,10000.0,Male,9,3.5651424432349748,East,No,Wholesale,Low
+High,Bachelor,Not Promoted,84.0,Yes,26,17099.94723184495,Female,0,6.524678290224917,North,No,Wholesale,High
+Moderate,Master,Not Promoted,19.0,No,33,19734.156831711487,Female,7,1.0,East,Yes,Online,Low
+Low,Bachelor,Not Promoted,70.0,No,43,23844.283306085774,Female,13,5.106443154272413,West,Yes,Online,Medium
+Low,Bachelor,Promoted,43.0,Yes,30,25744.316882067735,Male,5,9.43895367979412,North,No,Retail,High
+Moderate,Bachelor,Not Promoted,12.0,No,52,32230.920445806492,Male,17,1.0,East,Yes,Retail,Low
+High,Bachelor,Not Promoted,10.0,No,42,22750.884506966322,Female,11,5.865072749480877,South,No,Wholesale,High
+High,Bachelor,Not Promoted,63.0,Yes,33,19094.618957361556,Female,8,6.820971254042647,South,Yes,Wholesale,Low
+Low,Master,Not Promoted,4.0,No,51,20825.995455669137,Female,16,6.245360052166715,West,No,Wholesale,Medium
+High,Master,Promoted,38.0,No,45,16354.709392505643,Female,17,3.748981148794573,North,Yes,Online,Medium
+Moderate,Master,Not Promoted,94.0,No,38,19254.72378213638,Male,13,3.5529453445165604,West,Yes,Online,Low
+Low,High School,Not Promoted,27.0,Yes,22,17202.966186074595,Male,0,5.293009920612873,West,Yes,Online,Medium
+Moderate,Master,Not Promoted,8.0,No,51,23928.539680034777,Male,13,4.605420168198698,East,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,63.0,No,51,11670.185229304516,Female,14,6.176903044557239,East,No,Wholesale,Low
+High,Bachelor,Not Promoted,29.0,No,26,17404.59754953405,Female,8,1.0,North,Yes,Retail,Low
+High,High School,Promoted,91.0,Yes,46,30354.425432580756,Male,16,3.76754566617792,West,No,Wholesale,High
+Moderate,Bachelor,Not Promoted,93.0,Yes,52,27620.0925584178,Female,14,7.319019948033961,North,No,Retail,High
+Low,Master,Not Promoted,37.0,No,37,21496.363506007972,Female,10,2.9703668897627153,West,No,Online,Low
+Moderate,High School,Promoted,76.0,No,26,30093.364374482604,Female,0,2.467630725869563,North,Yes,Retail,Medium
+High,Bachelor,Not Promoted,58.0,Yes,35,19390.977841393156,Female,1,3.704296877463398,West,Yes,Online,Medium
+Moderate,High School,Not Promoted,96.0,No,23,13502.191376118568,Male,4,3.665790139824643,North,Yes,Online,Low
+Moderate,Master,Not Promoted,26.0,No,29,22613.981755253997,Male,0,7.502215007555413,North,Yes,Online,Medium
+Low,Bachelor,Not Promoted,93.0,Yes,56,26563.457414910623,Female,17,5.965122892628061,West,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,0.0,No,22,14957.025437219752,Male,0,3.4662002410789405,West,No,Wholesale,Low
+Low,Master,Not Promoted,46.0,No,33,15151.966527916953,Female,7,1.0,East,Yes,Online,Low
+High,High School,Not Promoted,87.0,No,60,28139.520539949473,Male,23,6.982652982285529,West,Yes,Retail,Low
+Moderate,Master,Not Promoted,83.0,Yes,40,25488.279411834068,Female,16,7.1259073457881215,South,Yes,Retail,High
+High,High School,Not Promoted,18.0,No,58,33405.54176937959,Female,19,3.751638314954193,West,Yes,Wholesale,Medium
+High,High School,Not Promoted,28.0,Yes,31,19159.573831555786,Female,5,5.115134437940116,North,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,39.0,No,49,16689.417276432516,Female,9,1.0,South,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,40.0,Yes,30,25251.159761354957,Male,4,7.443393638498003,East,Yes,Wholesale,High
+Moderate,High School,Promoted,67.0,Yes,56,29396.635496280433,Female,20,8.906090126070428,West,No,Wholesale,High
+High,Bachelor,Not Promoted,5.0,No,35,33308.937288986126,Female,9,1.846358560268618,West,No,Online,Medium
+Low,Master,Not Promoted,98.0,No,46,20389.239283418177,Female,14,5.359289265346988,West,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,57.0,No,29,,Female,0,1.17907678749095,North,No,Retail,Low
+High,Bachelor,Not Promoted,,No,48,16910.432958446625,Female,17,5.408547758904904,West,Yes,Wholesale,Low
+Low,Bachelor,Not Promoted,76.0,No,38,19972.899209278712,Female,13,2.2004266366011054,North,No,Wholesale,Medium
+Moderate,High School,Promoted,10.0,Yes,59,30017.37210126748,Female,21,3.3632602481286584,West,Yes,Wholesale,High
+High,Bachelor,Not Promoted,40.0,Yes,31,19237.46189666523,Male,3,6.523715958652481,North,Yes,Online,Medium
+Moderate,Bachelor,Promoted,0.0,Yes,33,23440.7168349004,Female,2,10.0,East,No,Wholesale,High
+Moderate,Bachelor,Not Promoted,29.0,Yes,34,33972.18352092218,Male,7,1.0839487374142656,East,No,Wholesale,Medium
+Moderate,Bachelor,Promoted,61.0,Yes,36,10000.0,Male,7,6.255837909861285,East,Yes,Online,High
+Low,Bachelor,Not Promoted,98.0,Yes,36,18017.45282887925,Male,6,7.615458153209956,North,Yes,Retail,Medium
+High,High School,Not Promoted,37.0,Yes,55,30357.749338476482,Female,21,10.0,East,Yes,Retail,High
+Low,Bachelor,Not Promoted,9.0,Yes,32,26085.622247091524,Female,7,5.279500313721694,West,Yes,Retail,Low
+Moderate,High School,Not Promoted,36.0,Yes,32,28390.09799268667,Female,9,1.4304010477364963,East,Yes,Online,Low
+Moderate,Bachelor,Promoted,82.0,No,31,30481.897812664312,Female,4,8.566301932532447,North,Yes,Retail,High
+Moderate,Bachelor,Promoted,100.0,Yes,51,32590.725151310846,Female,15,6.6370197896654926,North,Yes,Wholesale,High
+High,High School,Not Promoted,26.0,No,36,23618.99300420608,Male,7,4.421913699075828,East,Yes,Wholesale,Low
+Moderate,Bachelor,Not Promoted,54.0,No,25,13676.595962601725,Female,0,1.41990260502584,West,No,Retail,Low
+Moderate,Bachelor,Not Promoted,63.0,No,48,23833.806917235448,Male,10,2.296303246714708,East,No,Retail,Medium
+Moderate,Bachelor,Not Promoted,15.0,No,58,35000.0,Female,19,4.258159576043397,South,No,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,18.0,Yes,37,20810.458180023503,Male,10,3.8366930041595517,South,Yes,Online,Medium
+High,Bachelor,Promoted,,No,47,17357.716656270553,Male,13,6.608844464136913,North,No,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,11.0,No,31,20769.975117656642,Male,4,6.267922082611145,East,No,Wholesale,Medium
+High,Bachelor,Promoted,19.0,Yes,43,23212.347681223815,Male,10,8.097426658439446,North,Yes,Online,High
+Low,Bachelor,Not Promoted,45.0,No,39,24938.77697761959,Female,8,6.309573418410073,North,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,,No,58,26391.825131604845,Male,15,7.848155402523084,South,Yes,Wholesale,Medium
+Low,Bachelor,Not Promoted,52.0,No,23,14235.783361521753,Male,0,7.401412670754214,East,Yes,Retail,Low
+Moderate,Bachelor,Not Promoted,5.0,Yes,59,25995.779031805185,Female,23,3.6045560130909458,West,Yes,Retail,Medium
+Moderate,Bachelor,Promoted,42.0,No,27,22343.342750983527,Male,0,9.722735143525856,East,No,Wholesale,High
+Moderate,Master,Not Promoted,97.0,No,45,19217.12930658065,Male,13,9.904999376049592,South,No,Wholesale,High
+High,Master,Promoted,39.0,Yes,60,22236.316493639275,Female,18,,North,Yes,Online,Medium
+High,Bachelor,Not Promoted,42.0,No,44,11622.605181661947,Female,11,7.098916786439546,East,Yes,Online,Medium
+High,High School,Not Promoted,80.0,No,29,23751.24176112363,Male,3,1.1831364717727295,North,No,Online,Low
+Low,High School,Not Promoted,29.0,No,34,22223.65178522895,Female,5,1.0,West,Yes,Retail,Low
+Moderate,High School,Not Promoted,37.0,No,28,18605.14019380197,Female,3,6.953155006140413,North,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,38.0,Yes,45,29184.827020262153,Male,15,3.2812656036793126,South,Yes,Online,High
+Low,Bachelor,Not Promoted,84.0,Yes,34,20883.177688946915,Male,7,9.0448967766194,East,Yes,Retail,Medium
+High,Bachelor,Not Promoted,60.0,Yes,31,18058.315822107397,Female,8,7.697627723893657,North,Yes,Wholesale,Low
+Low,High School,Not Promoted,32.0,No,47,29453.386977653143,Male,17,5.05899222035025,East,Yes,Wholesale,Medium
+Low,Master,Promoted,88.0,Yes,34,26905.505480530086,Male,9,5.667829076486661,West,Yes,Online,High
+Moderate,Bachelor,Not Promoted,,No,52,19929.067426344784,Male,17,5.700294661119179,South,Yes,Retail,Low
+Moderate,Bachelor,Not Promoted,89.0,No,58,23554.04344227164,Male,22,6.584648287386376,East,Yes,Online,Low
+High,Bachelor,Not Promoted,,No,37,31307.82274457201,Female,11,4.642062371781316,South,Yes,Wholesale,High
+Moderate,High School,Not Promoted,23.0,No,42,23684.04086526486,Male,8,1.0,West,Yes,Wholesale,Low
+Moderate,High School,Not Promoted,42.0,No,48,19032.958028194123,Male,12,,West,Yes,Retail,High
+High,Bachelor,Not Promoted,81.0,No,32,21322.197019147425,Male,4,8.703016578420563,East,Yes,Retail,Medium
+High,Bachelor,Not Promoted,24.0,Yes,24,18616.483533641134,Male,2,3.235987464316392,South,No,Retail,High
+Low,High School,Promoted,61.0,Yes,45,25468.523160632118,Female,11,10.0,West,No,Online,High
+Moderate,Bachelor,Not Promoted,44.0,Yes,36,23383.664466997332,Female,9,5.696164291438889,East,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,53.0,No,24,17270.705358418403,Female,0,4.898959920120149,West,Yes,Retail,Medium
+High,Bachelor,Not Promoted,78.0,Yes,57,25818.882108802653,Male,19,7.561393672430331,South,No,Online,High
+High,Master,Promoted,91.0,Yes,33,16699.647397266588,Female,0,10.0,West,Yes,Online,High
+Low,High School,Not Promoted,23.0,Yes,57,19989.853051840713,Male,23,5.4926142035303105,North,No,Retail,Medium
+Low,Master,Not Promoted,51.0,No,24,14232.3676532916,Male,1,3.4534132512175324,North,No,Online,Low
+Moderate,High School,Not Promoted,52.0,Yes,46,24627.521566952695,Male,13,6.562689715333978,East,No,Wholesale,Low
+Low,Bachelor,Not Promoted,49.0,Yes,41,,Male,10,4.912975348169757,South,Yes,Online,Medium
+Moderate,Bachelor,Promoted,21.0,Yes,49,27242.510673651774,Male,18,6.788135090262598,North,Yes,Online,High
+Moderate,Bachelor,Not Promoted,,No,46,24823.68608250842,Male,15,3.4189589255446755,West,No,Wholesale,Low
+Moderate,High School,Not Promoted,46.0,No,42,15580.450814925625,Male,14,1.0,West,Yes,Online,Low
+Low,Bachelor,Not Promoted,9.0,No,37,25332.729429059353,Female,6,7.580050277540129,East,Yes,Online,High
+Moderate,High School,Not Promoted,77.0,No,31,22497.118052463156,Female,6,1.0,West,No,Retail,Low
+Moderate,Master,Promoted,35.0,Yes,30,27957.266098792643,Male,1,10.0,West,Yes,Wholesale,High
+Moderate,High School,Promoted,8.0,Yes,41,21761.45264208485,Female,5,4.61114378724081,North,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,54.0,No,28,15650.20333065198,Male,6,4.644739188507113,West,Yes,Online,Low
+High,Bachelor,Not Promoted,73.0,Yes,58,,Female,25,4.3307831263366365,South,Yes,Retail,High
+High,Bachelor,Not Promoted,42.0,No,35,17452.157798765296,Male,9,2.3566911306692138,South,Yes,Retail,Low
+High,Master,Not Promoted,24.0,No,29,,Female,5,4.323158944703124,West,No,Wholesale,Medium
+Moderate,High School,Not Promoted,69.0,No,56,23813.16826195294,Female,24,6.771442212692731,North,Yes,Retail,Low
+Low,Bachelor,Not Promoted,58.0,Yes,27,17630.843320532105,Male,1,3.3257001605039824,South,Yes,Retail,High
+High,Bachelor,Not Promoted,18.0,No,30,17553.410998999803,Male,3,7.310460261020177,South,Yes,Retail,Low
+High,Bachelor,Not Promoted,74.0,Yes,49,25237.728977632818,Male,13,5.033793849189875,South,No,Online,Low
+Moderate,High School,Not Promoted,39.0,No,44,23011.894220663333,Female,13,7.320578146063729,South,No,Wholesale,Low
+High,Bachelor,Not Promoted,93.0,Yes,23,12637.681447376326,Female,0,1.0,North,No,Wholesale,Low
+Low,Bachelor,Not Promoted,40.0,Yes,52,27950.371332529197,Male,20,4.846282719209221,South,Yes,Retail,Medium
+Low,Bachelor,Not Promoted,67.0,Yes,49,22265.67342104706,Female,12,2.3881645729399072,West,No,Online,Medium
+Moderate,High School,Promoted,48.0,Yes,60,18371.162314925587,Male,24,9.184042039797152,East,Yes,Online,Medium
+Moderate,High School,Promoted,18.0,No,45,27111.073782186173,Female,15,7.687775515926411,North,No,Online,Medium
+Low,Master,Not Promoted,83.0,Yes,43,22613.090959944733,Male,12,9.89096576892326,South,No,Online,Medium
+Moderate,Bachelor,Promoted,56.0,Yes,28,21920.344901322507,Male,1,7.539932493261415,South,No,Online,Medium
+Moderate,Bachelor,Not Promoted,93.0,Yes,32,16906.44608145836,Male,5,4.092701514872959,South,Yes,Online,Medium
+Low,Bachelor,Not Promoted,1.0,Yes,58,,Female,18,5.87984220016641,East,Yes,Retail,Low
+Moderate,Bachelor,Not Promoted,35.0,Yes,36,23539.1749027196,Female,8,9.240461654706474,East,No,Online,High
+High,High School,Promoted,16.0,Yes,36,27855.12690169746,Female,7,4.053458505520008,East,No,Wholesale,High
+High,Bachelor,Not Promoted,53.0,No,44,27786.198824248495,Female,12,8.636210082651212,East,No,Online,Medium
+High,Bachelor,Not Promoted,12.0,No,44,27980.280016480458,Male,12,4.824138297259301,North,Yes,Online,Low
+Low,Bachelor,Promoted,11.0,Yes,33,24577.60563705529,Male,7,2.0718758286831997,West,No,Wholesale,Medium
+High,Bachelor,Not Promoted,21.0,Yes,60,24917.216571299265,Male,22,1.8424497374912308,West,Yes,Wholesale,Medium
+Moderate,High School,Promoted,40.0,No,33,20287.63470703362,Male,7,3.737440159466403,North,Yes,Online,High
+Moderate,Bachelor,Not Promoted,33.0,No,45,28376.049206764925,Female,14,4.759786870600827,North,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,97.0,No,27,16193.310589480356,Male,0,4.382334355030811,East,No,Retail,Medium
+High,High School,Not Promoted,31.0,No,46,,Female,13,,West,Yes,Retail,Medium
+Low,Bachelor,Not Promoted,17.0,No,58,27862.08223181525,Female,25,10.0,West,Yes,Wholesale,High
+Low,High School,Not Promoted,71.0,No,47,18599.58967174029,Male,21,5.617347740322921,East,Yes,Online,Low
+Low,Bachelor,Not Promoted,85.0,Yes,24,10000.0,Male,0,1.0,West,Yes,Wholesale,Low
+Moderate,Master,Promoted,46.0,Yes,30,18153.093608349816,Female,2,10.0,West,No,Retail,High
+Low,Bachelor,Not Promoted,49.0,Yes,23,23231.883934815018,Male,4,9.838809507611153,North,Yes,Retail,High
+Moderate,High School,Not Promoted,89.0,Yes,26,17455.668438756893,Male,1,8.282702524279518,North,No,Online,Medium
+High,Master,Not Promoted,20.0,Yes,42,19392.512924206618,Female,15,5.645032454351128,North,Yes,Online,Low
+Moderate,Master,Not Promoted,15.0,Yes,50,18947.385187215106,Female,24,4.764070631985822,West,Yes,Retail,Low
+Moderate,High School,Not Promoted,92.0,No,56,22171.37397685878,Male,24,2.3344325238932253,East,Yes,Wholesale,Medium
+Low,Master,Not Promoted,55.0,No,49,21803.78550909047,Male,10,1.0,West,Yes,Online,Low
+High,High School,Not Promoted,25.0,No,37,10000.0,Male,7,5.587728794626674,North,Yes,Retail,Low
+High,Bachelor,Not Promoted,22.0,No,53,14951.723982892276,Female,19,9.943590107161778,North,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,1.0,Yes,34,23724.86440360077,Male,6,4.398514875629922,West,No,Retail,High
+Low,High School,Not Promoted,,Yes,28,24814.534218137636,Male,3,3.5448893502477627,North,No,Retail,High
+High,Bachelor,Not Promoted,100.0,Yes,44,13911.884560399805,Female,5,2.9745994342000692,East,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,48.0,Yes,46,25952.900334552633,Female,10,1.6059125480129404,West,No,Online,Medium
+Moderate,Master,Not Promoted,3.0,Yes,53,28103.77670352935,Male,19,3.9377050843407315,West,Yes,Retail,High
+Moderate,Bachelor,Not Promoted,50.0,No,58,29404.800892323387,Female,21,10.0,South,Yes,Wholesale,High
+Moderate,Master,Not Promoted,25.0,Yes,42,23281.883201028228,Male,7,1.0,North,Yes,Wholesale,Low
+Low,Bachelor,Not Promoted,71.0,No,29,16594.361944592998,Male,3,1.0,West,Yes,Online,Low
+Moderate,Master,Not Promoted,61.0,No,36,15306.97140531821,Male,8,1.541358614769882,East,No,Retail,Low
+Low,Master,Not Promoted,4.0,No,40,16120.222846423807,Male,12,,East,Yes,Wholesale,Low
+Moderate,Master,Not Promoted,92.0,Yes,33,23711.5162446431,Female,11,2.2106400370045796,South,Yes,Online,Low
+Low,Master,Not Promoted,73.0,Yes,26,,Male,2,8.995969503565629,North,Yes,Wholesale,High
+Moderate,Bachelor,Promoted,26.0,No,52,21312.76510863641,Male,15,,West,Yes,Online,Medium
+Moderate,High School,Not Promoted,82.0,No,23,23490.67854579458,Male,6,2.8376908677873267,North,Yes,Wholesale,Low
+High,Bachelor,Not Promoted,65.0,Yes,56,24460.892501601727,Male,12,8.194594508564727,East,No,Wholesale,Medium
+Low,Bachelor,Not Promoted,52.0,No,59,21053.74706292521,Male,25,2.455655338401651,North,No,Online,Medium
+High,Bachelor,Not Promoted,43.0,Yes,23,29436.162086897613,Male,0,3.3620986137496587,West,No,Retail,High
+Low,Master,Not Promoted,51.0,Yes,31,28402.90339391994,Male,2,7.5760472273025385,West,Yes,Retail,High
+Moderate,Bachelor,Not Promoted,29.0,No,58,20766.750178760198,Male,22,8.685342069976851,West,Yes,Online,Medium
+Moderate,Master,Not Promoted,80.0,No,54,30425.161978836157,Female,20,4.358246441269788,North,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,19.0,Yes,58,,Female,20,10.0,South,Yes,Retail,High
+Moderate,High School,Not Promoted,99.0,Yes,43,26560.8058682683,Male,11,8.415631441036481,East,Yes,Retail,High
+Moderate,High School,Not Promoted,56.0,Yes,22,21314.74271239924,Male,2,4.068994231823583,East,Yes,Online,High
+Moderate,High School,Not Promoted,42.0,No,47,13626.43625321273,Male,19,,West,Yes,Wholesale,Low
+Moderate,Bachelor,Promoted,71.0,No,41,23941.770178272112,Female,11,4.566613675763904,East,No,Wholesale,Low
+Moderate,Bachelor,Not Promoted,0.0,No,58,19544.27660163653,Male,21,2.22235163591405,South,Yes,Wholesale,Low
+Low,Bachelor,Not Promoted,54.0,Yes,25,21950.432132617923,Female,2,2.0582435050550583,East,No,Online,Low
+High,Bachelor,Promoted,,Yes,35,20885.69361320866,Male,8,7.918812280831507,North,No,Wholesale,High
+Moderate,Master,Not Promoted,51.0,No,22,19767.6042801192,Female,0,3.979250127177129,North,Yes,Wholesale,Low
+High,High School,Not Promoted,30.0,Yes,53,27855.574602719076,Male,18,3.1815134625226644,East,No,Online,Medium
+Moderate,High School,Not Promoted,95.0,No,26,13543.852958477873,Female,0,1.8112436622217647,North,Yes,Retail,Low
+High,Master,Not Promoted,12.0,Yes,26,21219.632688919144,Male,5,7.71172834658008,South,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,0.0,No,33,17151.067598786238,Female,5,1.7074913301671648,North,Yes,Retail,Low
+Moderate,Master,Promoted,14.0,Yes,52,30577.60723409097,Female,13,6.817345064414768,South,No,Wholesale,High
+Moderate,Bachelor,Not Promoted,80.0,No,23,22333.11643000302,Female,5,2.4427199410277582,West,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,11.0,No,28,10000.0,Male,6,4.57318265220799,West,No,Retail,Low
+High,Bachelor,Not Promoted,99.0,No,52,27057.733006025534,Male,16,1.0,East,Yes,Online,Low
+Moderate,Master,Not Promoted,32.0,No,35,,Female,8,6.020114936184573,South,Yes,Retail,Medium
+Moderate,High School,Not Promoted,50.0,Yes,56,22507.667537443427,Female,15,8.407461593600651,North,Yes,Wholesale,Medium
+Low,Bachelor,Not Promoted,43.0,Yes,55,24053.64933108872,Female,20,6.803614361427075,West,Yes,Online,Medium
+Moderate,High School,Not Promoted,43.0,Yes,24,20612.758735969535,Male,2,5.373344963436895,East,Yes,Online,High
+Low,High School,Not Promoted,98.0,Yes,27,22794.157320947597,Male,0,8.619741680684676,North,Yes,Retail,Medium
+Moderate,Master,Promoted,6.0,No,32,21273.762340816997,Female,3,7.959656686992886,North,No,Retail,High
+Moderate,High School,Not Promoted,96.0,Yes,25,16460.529124234534,Female,0,2.5489581575681086,West,No,Wholesale,Low
+High,Bachelor,Not Promoted,98.0,Yes,35,21239.995716452406,Male,6,10.0,East,No,Wholesale,High
+Low,Bachelor,Promoted,20.0,Yes,40,31750.66620435944,Male,11,5.091549284756082,East,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,87.0,No,30,,Female,5,6.959846034858687,East,No,Online,High
+High,Master,Not Promoted,55.0,No,42,19304.04723401309,Female,12,1.8214261377441225,South,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,57.0,No,59,24879.70350419104,Male,23,4.455115254758533,East,No,Online,High
+Moderate,High School,Not Promoted,22.0,No,51,25187.206294291413,Female,15,1.2551480023545807,South,Yes,Online,Medium
+Low,Master,Not Promoted,91.0,Yes,28,21441.629241586215,Female,6,9.681717149491119,West,Yes,Online,Medium
+Moderate,Bachelor,Not Promoted,54.0,No,44,15614.670863839605,Female,21,1.0,South,No,Retail,Low
+High,Master,Promoted,62.0,Yes,60,33444.12401461124,Female,24,5.173701629703488,South,Yes,Online,High
+High,Master,Promoted,8.0,Yes,59,26331.224463317023,Male,25,5.7209017139711245,East,Yes,Wholesale,High
+Moderate,Master,Not Promoted,,Yes,45,21589.00088324064,Female,11,6.613020981262693,South,Yes,Retail,High
+Moderate,High School,Not Promoted,69.0,No,37,21801.245968877945,Male,7,5.802038857033393,North,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,14.0,No,39,13098.669786285853,Female,9,1.0,South,No,Online,Low
+Moderate,Master,Promoted,44.0,Yes,42,18524.488975179116,Male,9,4.331280783744414,South,Yes,Wholesale,High
+Low,Bachelor,Not Promoted,43.0,No,59,16752.753941470764,Female,16,1.6923295323561556,North,Yes,Online,Low
+Low,Bachelor,Not Promoted,42.0,No,24,25099.500191483286,Male,0,9.43032404229389,North,Yes,Online,High
+Low,High School,Not Promoted,97.0,No,51,20134.686161734564,Male,15,7.106549804787165,South,Yes,Retail,Medium
+Moderate,Bachelor,Not Promoted,68.0,No,33,21836.33948155132,Female,4,1.062816126577573,South,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,87.0,No,51,23075.92860194408,Female,11,6.699217575005985,West,Yes,Wholesale,Medium
+Moderate,High School,Promoted,94.0,No,39,27348.76123694769,Male,8,3.1970677956296845,South,No,Retail,Low
+High,High School,Not Promoted,18.0,No,45,19647.67487508697,Female,16,5.475758901342722,South,Yes,Wholesale,Low
+Moderate,Bachelor,Promoted,23.0,Yes,52,20867.834725324567,Male,24,8.742855612037706,East,Yes,Wholesale,High
+Moderate,Bachelor,Not Promoted,60.0,No,30,13787.412151661749,Male,4,,East,Yes,Wholesale,Low
+Low,High School,Not Promoted,41.0,No,42,27197.998653748302,Male,15,1.0,South,Yes,Wholesale,Low
+Moderate,Master,Not Promoted,,No,23,23648.426230531924,Female,7,6.26315578311371,South,Yes,Retail,Low
+Low,Bachelor,Promoted,56.0,No,36,15217.525020209112,Female,5,7.278421141276143,South,No,Wholesale,Medium
+High,Bachelor,Not Promoted,82.0,No,51,,Female,16,9.474508977475512,East,Yes,Retail,High
+High,Bachelor,Not Promoted,33.0,Yes,27,17174.308026765466,Male,6,1.0,South,No,Wholesale,Low
+Moderate,Bachelor,Not Promoted,92.0,Yes,31,27357.116700810515,Female,7,4.821312252731469,North,No,Retail,Low
+Moderate,Master,Promoted,13.0,Yes,31,19622.80425111179,Male,8,4.39153212896538,East,Yes,Retail,Medium
+Moderate,Bachelor,Promoted,75.0,No,30,24226.91704885568,Female,6,6.173849110387816,South,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,57.0,No,59,,Male,21,3.4726194483388966,North,Yes,Retail,Low
+Moderate,High School,Not Promoted,80.0,No,41,12239.079947236465,Male,11,5.007311761027342,North,No,Wholesale,Medium
+Moderate,High School,Promoted,6.0,Yes,39,33150.304276406096,Male,10,6.371241565964127,North,No,Wholesale,High
+High,Bachelor,Not Promoted,8.0,No,51,22586.542866757503,Female,15,8.43425828208756,West,Yes,Retail,Medium
+Low,High School,Not Promoted,94.0,Yes,57,26482.774818192916,Male,19,4.383118350196991,North,Yes,Online,High
+Moderate,High School,Not Promoted,12.0,No,33,31235.526139164576,Female,5,9.812271560431602,North,Yes,Online,High
+Low,Bachelor,Not Promoted,60.0,Yes,27,25755.053959858436,Male,10,,West,No,Wholesale,High
+Moderate,Master,Not Promoted,,Yes,39,17656.493901271104,Male,9,4.681519801859901,South,Yes,Retail,High
+Low,Bachelor,Not Promoted,88.0,Yes,58,27111.75995142952,Male,18,8.734604359143589,North,No,Wholesale,High
+Moderate,Bachelor,Not Promoted,16.0,Yes,39,18258.003279639903,Male,11,,West,Yes,Wholesale,Medium
+Moderate,High School,Not Promoted,25.0,Yes,37,22665.06121101733,Male,9,2.216833561472285,South,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,84.0,Yes,35,10000.0,Male,8,1.0,North,No,Online,Low
+Moderate,Bachelor,Not Promoted,46.0,Yes,41,21243.998696783605,Male,7,,East,No,Retail,High
+Moderate,Master,Not Promoted,30.0,Yes,60,24303.761987699763,Female,25,9.499107600718562,West,No,Wholesale,High
+Low,High School,Not Promoted,13.0,No,45,22446.02661825319,Female,13,1.0,East,Yes,Retail,Low
+High,Bachelor,Promoted,72.0,Yes,46,30441.083575522294,Male,14,,North,Yes,Wholesale,High
+High,Bachelor,Promoted,9.0,Yes,59,,Female,24,9.949066071369657,West,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,,Yes,60,12957.45936645072,Female,20,1.0,East,No,Retail,Low
+Low,Bachelor,Not Promoted,,No,24,19823.886647960244,Female,0,9.644444039089851,South,No,Wholesale,Medium
+Moderate,High School,Not Promoted,72.0,Yes,26,14723.407014639279,Male,2,,East,Yes,Wholesale,Medium
+High,Master,Not Promoted,89.0,Yes,25,15695.590546620788,Male,2,7.308400880789548,North,Yes,Retail,Medium
+High,Bachelor,Not Promoted,97.0,Yes,27,26247.489571169142,Female,7,1.6408845837325974,North,No,Online,Medium
+Moderate,Master,Not Promoted,,Yes,60,17982.48501262472,Female,19,8.9344925080172,West,No,Online,High
+Moderate,Bachelor,Not Promoted,86.0,No,38,24760.275522722317,Male,10,2.075782799247619,West,No,Online,Medium
+High,High School,Not Promoted,97.0,Yes,41,20804.918854284984,Male,11,8.02851709052276,South,No,Online,Medium
+High,High School,Not Promoted,88.0,Yes,43,16315.44588167491,Female,13,3.2638575386172644,South,No,Online,Low
+High,Bachelor,Promoted,73.0,Yes,46,23519.211947539916,Female,12,10.0,North,Yes,Wholesale,High
+High,Bachelor,Not Promoted,18.0,Yes,33,19136.068136278514,Female,9,2.0589372267646606,South,Yes,Retail,Medium
+Moderate,Master,Not Promoted,81.0,Yes,60,20778.030060057732,Male,25,7.018053928536405,West,No,Online,High
+Moderate,Bachelor,Not Promoted,28.0,No,35,16246.73822782089,Male,4,,West,No,Wholesale,Low
+High,Master,Not Promoted,89.0,Yes,60,20844.863720333415,Male,18,,East,Yes,Retail,Medium
+Moderate,Master,Not Promoted,0.0,Yes,36,22385.445492512103,Male,3,6.774899407189411,South,No,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,10.0,No,56,11773.362168847127,Male,20,7.425667929966016,East,Yes,Wholesale,Low
+High,Bachelor,Promoted,40.0,No,39,18188.184876193085,Male,7,4.557349316930123,North,Yes,Wholesale,Medium
+Moderate,High School,Not Promoted,30.0,No,43,17491.590988995635,Female,12,7.584760576239825,East,No,Retail,Low
+Low,Master,Not Promoted,68.0,Yes,39,18651.12804374871,Male,10,5.774743264969304,South,No,Retail,Medium
+High,Master,Not Promoted,4.0,No,39,15949.51772059843,Male,13,1.0,East,Yes,Online,Low
+Moderate,High School,Not Promoted,28.0,Yes,52,18838.93439448386,Female,16,7.594110534664132,West,No,Online,Low
+Moderate,Bachelor,Promoted,38.0,Yes,31,33712.915285081704,Male,6,7.191295959331924,West,Yes,Retail,High
+Low,Master,Not Promoted,25.0,Yes,39,30343.293446639393,Female,7,2.53445163530619,South,Yes,Wholesale,Medium
+Moderate,Master,Not Promoted,42.0,No,56,32316.274026194522,Female,19,3.231204122743593,North,Yes,Wholesale,Medium
+Moderate,Bachelor,Not Promoted,12.0,Yes,55,21937.308417843462,Female,19,1.0,North,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,100.0,No,24,21416.58269678369,Female,0,1.9744388669834843,West,No,Wholesale,Low
+Moderate,Bachelor,Not Promoted,60.0,No,57,15872.431087106299,Male,20,8.9981695443737,East,No,Online,Medium
+Low,Master,Not Promoted,22.0,Yes,40,14107.461101085679,Male,11,1.1738246834375143,North,No,Online,Medium
+High,Master,Not Promoted,95.0,No,42,20468.218807809495,Male,10,1.8306279599270803,East,Yes,Online,Low
+Moderate,Bachelor,Not Promoted,79.0,Yes,58,33394.06366823078,Female,22,5.599349339425471,East,No,Online,Medium
+High,Bachelor,Not Promoted,61.0,No,51,16767.731555718383,Male,16,7.961287442586057,South,No,Retail,Low
+High,High School,Not Promoted,83.0,No,47,16942.49385699595,Female,18,7.244731139536306,North,No,Wholesale,Low
+Low,Bachelor,Promoted,89.0,Yes,38,31407.8667492647,Male,8,3.762497273581597,East,No,Online,High
+Moderate,Master,Not Promoted,96.0,No,47,17591.86738434364,Female,19,5.9307376987391764,South,Yes,Wholesale,Low
+High,Bachelor,Not Promoted,13.0,Yes,57,23568.662516058033,Male,20,4.057251021485101,North,Yes,Online,High
+High,High School,Not Promoted,30.0,Yes,33,25164.429548067485,Male,5,6.763778700868148,North,No,Wholesale,Medium
